@@ -58,7 +58,7 @@ The eight sources from Attewell to Miller and Heiman, and Swait, reached this fi
 - Most of TCG is synthesis, and the neighbors below hold the parts.
 - Four things look like the author's own: the question asked by kind of cost, the cost a buyer expects against the cost it would meet, Turnkey's erosion, and a seller's reach set by the cost it is built to carry. Nelson (1970) and Darby and Karni (1973) narrow the first, come near the second and fourth, and leave the third.
 - TCG concedes that costs add and that a gain can offset one. Constitution 7.0 dropped the rule that forbade it, and keeps one wall: a rule that forbids a purchase outright.
-- Each neighbor yields a prediction that differs from TCG's. [06-calibration.md](../01-foundation/06-calibration.md) carries the ones waiting on data, as items 52 and 68. Item 69 is a question the neighbors raise and no claim answers.
+- Each neighbor yields a prediction that differs from TCG's. [04-predictions-and-tests.md](../01-foundation/04-predictions-and-tests.md) carries the ones waiting on data, as P7 and P11. P5 is a question the neighbors raise and no claim answers.
 
 ## Gartner and CEB buyer enablement
 
@@ -88,7 +88,7 @@ Anderson, Narus and van Rossum argue that a value proposition should state the f
 
 Skok and Janz tie the motion to economics. Contract value must cover acquisition cost, and sales complexity raises that cost steeply, so low-value products go low-touch. TCG concedes the heuristic works and says why. Approval rules in most firms track spend, so a small purchase clears with one signature and a large one calls for a committee. That is claim 8's exception. Product-led sales, where a sales team picks up accounts that usage surfaces, is a search cost the buyer carries alone followed by a consensus or implementation cost the seller carries.
 
-**The separating predictions.** The heuristic breaks where something other than spend drives the consensus cost. A low-value tool that needs a security review and a finance sign-off should go low-touch by Skok and Janz. TCG predicts it stalls unless a marketplace contract or a pre-approved vendor list carries the cost (item 68). Second, TCG predicts the sales-assist stage arrives when vendors enter a category, with buyer size held constant. The usual account says it arrives as sellers move upmarket (item 52).
+**The separating predictions.** The heuristic breaks where something other than spend drives the consensus cost. A low-value tool that needs a security review and a finance sign-off should go low-touch by Skok and Janz. TCG predicts it stalls unless a marketplace contract or a pre-approved vendor list carries the cost (P11). Second, TCG predicts the sales-assist stage arrives when vendors enter a category, with buyer size held constant. The usual account says it arrives as sellers move upmarket (P7).
 
 ## Total cost of ownership and Cannon and Homburg
 
@@ -96,7 +96,7 @@ Ellram's total cost of ownership looks beyond price to the acquisition, transact
 
 TCG concedes the sum. Before 7.0 it held that a low total built on one high cost could not clear a buyer. The evidence read cutoffs as steep penalties (Swait), and the author's own account has a hard-to-move organization seeking a gain large enough to justify the effort, so 7.0 dropped the rule. What TCG adds is the earlier question, whether the buyer buys from anyone, and the claim that the kind of cost decides the motion.
 
-**The open question.** Both neighbors model the costs as additive, so lowering any cost gains. Versions of TCG before 7.0 predicted an interaction, that work on a cost not in the way does little until the one in the way falls. No claim in 7.0 states it, and item 69 records the question.
+**The open question.** Both neighbors model the costs as additive, so lowering any cost gains. Versions of TCG before 7.0 predicted an interaction, that work on a cost not in the way does little until the one in the way falls. No claim in 7.0 states it, and P5 records the question.
 
 ## Academic channel and buying work
 
@@ -123,7 +123,7 @@ Nelson (1970) sorts consumer goods by the cheaper way to learn their quality. *S
 
 - A buyer that verifies by trying, which is how claim 6's plug-in purchase is checked, is Nelson's experience where a purchase is cheap and frequent.
 - How often a buyer purchases sets how many options it samples. A rare purchase gets few samples and more outside advice, which is why a buyer making a large purchase once asks for references.
-- A free sample turns experience into search, because the buyer inspects without purchasing. A free trial does the same. TCG draws the line elsewhere. It names a cost for the buyer's question and not for when the buyer asks it, so a trial stays under implementation ([07-open-questions.md](../01-foundation/07-open-questions.md), question D).
+- A free sample turns experience into search, because the buyer inspects without purchasing. A free trial does the same. TCG draws the line elsewhere. It names a cost for the buyer's question and not for when the buyer asks it, so a trial stays under implementation ([05-open-questions.md](../01-foundation/05-open-questions.md), question D).
 
 **Where TCG differs.**
 
@@ -136,7 +136,7 @@ Nelson (1970) sorts consumer goods by the cheaper way to learn their quality. *S
 
 **How the categories map.** The mapping is looser than this file once recalled. Search-led names a market where the buyer does not find the seller or cannot evaluate it, and Nelson assumes the finding away. His experience covers a Turnkey market, where trying is cheap, and part of implementation-led, where the buyer learns only by using and each use is expensive. He separates those two by how often the buyer purchases. TCG separates them by whether either side builds something worth less anywhere else.
 
-**The separating prediction.** In Nelson's model the size of a buyer's sample depends on how often it buys and on the spread of quality, and the number of sellers does not enter. Entrants then compete to be among the few a buyer samples, through advertising and recommendation, and the buyer's cost of evaluating stays where it was. Nelson does not vary entry, so this is his model's implication and no claim of his. Claim 3 says entrants' cheap claims raise every buyer's search cost. The test is whether the number of vendors a buyer evaluates, and the time it spends, rise with the vendor count in a category. It sits beside item 52.
+**The separating prediction.** In Nelson's model the size of a buyer's sample depends on how often it buys and on the spread of quality, and the number of sellers does not enter. Entrants then compete to be among the few a buyer samples, through advertising and recommendation, and the buyer's cost of evaluating stays where it was. Nelson does not vary entry, so this is his model's implication and no claim of his. Claim 3 says entrants' cheap claims raise every buyer's search cost. The test is whether the number of vendors a buyer evaluates, and the time it spends, rise with the vendor count in a category. It sits beside P7.
 
 ## Darby and Karni: credence qualities
 
@@ -145,11 +145,11 @@ Darby and Karni (1973) add a third kind of quality to Nelson's two. A *credence*
 **What TCG concedes.** Several pieces of axioms II and III are here.
 
 - **A sales organization evaluates for the buyer.** The paper calls evaluating other firms' output a key function of a sales organization. A firm that sells honest advice earns a reputation it can charge for. That is the premise that a seller carries part of the buyer's search.
-- **Future business keeps a seller honest.** The more a customer's future purchases are worth, the less the seller oversells, so tourists fare worse than regulars. Claims 10 to 12 lean on the same force, and so does the Enforcement Ledger's rule for a purchase that happens once.
+- **Future business keeps a seller honest.** The more a customer's future purchases are worth, the less the seller oversells, so tourists fare worse than regulars. Claims 10 to 12 lean on the same force, and so does the Implementation Ledger's rule for a purchase that happens once.
 - **The remedies are the same three.** Markets raise the buyer's ability to judge, raise what the buyer's future business is worth, or shift the loss from a bad result to the seller through warranties, service contracts and leases. The Test stage, the renewal and the gates do those three jobs.
 - **A guarantee has a limit.** A seller that carries the whole result removes the buyer's reason to take care. Guarantees then appear only where the buyer's own effect on the result is small or easy to see. Claim 12 answers that limit with stages that bind both sides.
 - **A firm with enough demand builds.** A fleet owner runs its own repair shop, and the problem disappears. That is the build option in the buyer's first question.
-- **A joint result cannot be traced.** Where buyer and seller produce the outcome together, the buyer cannot tell what the seller's part was worth. Item 51 says the same of a failure after signature.
+- **A joint result cannot be traced.** Where buyer and seller produce the outcome together, the buyer cannot tell what the seller's part was worth. Question I says the same of a failure after signature.
 
 **Where TCG differs.**
 
@@ -164,7 +164,7 @@ Darby and Karni (1973) add a third kind of quality to Nelson's two. A *credence*
 1. Their client keeps returning until it detects a fault, and detection is costly. Claim 10 says whether the product worked here decides renewal. Take accounts where the outcome measure has not moved and nobody has found a failure. Their model has those accounts renew, and claim 10 has them contract. The [Sustaining Adoption Review](../../practice/adoption-review.md)'s records could test it.
 2. A buyer discounts a diagnosis from the party that sells the treatment. Discovery that enlarges the seller's own billable work should then lose more buyers than discovery the seller pays for or someone else judges. TCG has Map and Test run at the seller's cost with the buyer's skeptic judging, and no claim says who has to do the discovery for a buyer to believe it.
 
-**The later literature.** Dulleck and Kerschbamer (2001) reduce the models that followed to three conditions. Markets solve the problem at no cost when buyers are alike, when the buyer stays with the seller once diagnosed, and when either the treatment can be verified or the seller is liable for the result. Without the second, buyers pay for diagnosis more than once. Without the third, sellers always supply the cheap treatment, and buyers who expect that stay away. Each condition names something an instrument supplies: the stop price holds the buyer after discovery, the Enforcement Ledger's evidence columns make the work checkable, and gates with credits make the seller liable. One result bears on pay. An expert that earns the same margin on every treatment has no reason to misadvise.
+**The later literature.** Dulleck and Kerschbamer (2001) reduce the models that followed to three conditions. Markets solve the problem at no cost when buyers are alike, when the buyer stays with the seller once diagnosed, and when either the treatment can be verified or the seller is liable for the result. Without the second, buyers pay for diagnosis more than once. Without the third, sellers always supply the cheap treatment, and buyers who expect that stay away. Each condition names something an instrument supplies: the stop price holds the buyer after discovery, the Implementation Ledger's evidence columns make the work checkable, and gates with credits make the seller liable. One result bears on pay. An expert that earns the same margin on every treatment has no reason to misadvise.
 
 ## Hockenmaier
 
@@ -172,19 +172,24 @@ Hockenmaier (2023) applies Dahlman's three costs to marketplaces. A marketplace 
 
 **The separating prediction.** His stages imply a fixed order of removal. TCG predicts the order follows the cost in the way, so a services marketplace whose buyers doubt delivery should lead with guarantees before search.
 
-## Neighbors not yet read
+## Sales-force control, channel architecture, and pre-sale free-riding
 
-These came up in working sessions on 2026-11-09 and 2026-11-10, from memory. None is in the source list, and none has been opened. Each needs reading before any file cites it.
+Several neighbors bear directly on claim 5 (org-bounded reach and pay) and claim 9 (front-loaded discovery):
+
+- **Anderson (1985) and Anderson and Oliver (1987)** (*Marketing Science*, *Journal of Marketing*, abstracts verified) apply transaction cost analysis to sales-force design and control. When salesperson performance is hard to evaluate, products are complex, and nonselling activities matter, firms integrate a direct sales force and shift from pure outcome-based commissions (bookings) toward behavior-based control. That provides direct peer-reviewed backing for claim 5's pay rule and its condition that discovery must be defined before tying pay to downstream scope.
+- **Attewell (1992)** (*Organization Science*, citing Brown 1981) argues that supply-side mediating institutions determine who can adopt complex technology by accumulating rare-event implementation know-how that no single buyer can amortize. That backs claim 5's reach half: what a seller is built to carry sets which buyers it can serve.
+- **Leslie and Holloway (2006)** (*Harvard Business Review*, *The Sales Learning Curve*) and **Balfour (2017)** (*Four Fits*) are practitioner prior art for claim 5: an organization's channel and sales-model fit constrain which market segments it can reach until the organization itself changes.
+- **Choffray and Lilien (1978)** (*Journal of Marketing*, abstract verified) build an operational industrial buying-center model that segments markets by buying-center composition and combines heterogeneous individual role evaluations into a group choice. It is a direct academic ancestor of the [Consensus Ledger](../../practice/consensus-ledger.md).
+- **Munger (2018)** (*Tomorrow 3.0*, Cambridge University Press) argues that sharing-economy platforms sell reductions in three transaction costs: triangulation (matching), transfer, and trust. Like Hockenmaier (2023), it shares TCG's premise for platforms and consumers, without the B2B buying center or built-in implementation.
+- **Telser (1960)** (*Journal of Law and Economics*, full text verified) shows that when a seller provides costly pre-sale services (demonstrations, diagnosis) that a buyer can take to a cheaper rival who skipped those services, free-riding destroys the seller's incentive to provide them unless protected. This directly pressures claim 9's unpaid pre-sale discovery whenever discovery outputs are portable across vendors.
+
+## Neighbors not yet read
 
 | Source | What it would bear on |
 |---|---|
-| Choffray and Lilien (1978) | A feasibility screen, then individual evaluation, then a group decision, for industrial buying. |
-| Hausmann, Rodrik and Velasco (2005), Kremer (1993), Goldratt | Relieving a constraint that does not bind does nothing. The interaction item 69 asks about is an old idea in other fields. |
+| Hausmann, Rodrik and Velasco (2005), Kremer (1993), Goldratt | Relieving a constraint that does not bind does nothing. The interaction P5 asks about is an old idea in other fields. |
 | Rogers, on the attributes of an innovation | Trialability and compatibility are claim 6's tests and claim 2's workflow reading. The repository cites them only through [implementation-science.md](./implementation-science.md). |
 | Zeithaml (1988), Kotler on total customer cost | The premise that buying costs more than the price. |
-| Munger (2018), *Tomorrow 3.0* | Firms that sell reductions in three transaction costs. |
-| Leslie's sales compass, Balfour's four fits | Practitioner prior art for claim 5, a seller's reach set by how it is built. |
-| Telser (1960) | Help given before commitment can walk to a cheaper rival, which bears on claim 9. Darby and Karni cite it for advice a seller cannot charge for. |
 
 None assembles TCG's structure as recalled, so they would narrow what is the author's own without removing it.
 

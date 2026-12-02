@@ -68,7 +68,7 @@ Claim 2 says two things a leader can see predict the cost before any deal. Read 
 
 **The signals come first, because a stall can appear before its cause.** A buyer prices a later cost when it makes an earlier decision. One that expects its organization to fight the change may never look at all, and the seller records a search problem. Where buyers stop says where the stall appears. The workflow and the organization say why. That holds for one buyer. Across markets claim 2's test still commits each reading to its place, and a market whose buyers stop somewhere else counts against the reading.
 
-**What this reading does not yet do.** The question that comes before it, whether the buyer pays for the problem today, is untested. The reading also has no shared scale for ranking two costs that are both in the way. Open questions 66 and 67 in [07-open-questions.md](./07-open-questions.md) carry both. Until the second is settled, a market with two costs in the way runs both motions.
+**What this reading does not yet do.** The question that comes before it, whether the buyer pays for the problem today, is untested. The reading also has no shared scale for ranking two costs that are both in the way. Questions B and D in [05-open-questions.md](./05-open-questions.md) carry both. Until the second is settled, a market with two costs in the way runs both motions.
 
 ---
 
@@ -78,8 +78,8 @@ Claim 2 says two things a leader can see predict the cost before any deal. Read 
 |---|---|---|---|
 | Buyers carry every cost alone, and the purchase is plug-in | **Turnkey** | Published pricing, automated provisioning, a self-service trial. The relay model and pay on bookings fit here | None needed |
 | Search is in the way | **Search-led** | Teaching where the category is unnamed, a channel where the buyer is out of reach, and commitments that cost the seller something | The [Market Reading](../../practice/00-market-reading.md)'s search ledger and the [Friction Allocation Diagnostic](../../practice/friction-allocation-diagnostic.md) |
-| Consensus is in the way | **Consensus-led** | Each decision role's concern collected one to one, an arrangement each role can accept, and a sponsor who holds the decision together | The [Bargaining Ledger](../../practice/bargaining-ledger.md), beside the incumbent qualification practice |
-| Implementation is in the way | **Implementation-led** | Discovery, a walk through how the project would fail, a staged plan agreed before signature, and a review after it | The [Enforcement Ledger](../../practice/enforcement-ledger.md), then the [Sustaining Adoption Review](../../practice/adoption-review.md) |
+| Consensus is in the way | **Consensus-led** | Each decision role's concern collected one to one, an arrangement each role can accept, and a sponsor who holds the decision together | The [Consensus Ledger](../../practice/consensus-ledger.md), beside the incumbent qualification practice |
+| Implementation is in the way | **Implementation-led** | Discovery, a walk through how the project would fail, a staged plan agreed before signature, and a review after it | The [Implementation Ledger](../../practice/implementation-ledger.md), then the [Sustaining Adoption Review](../../practice/adoption-review.md) |
 | Two costs are in the way | **Run together** | Both sets, with neither picked as the motion | Whatever the two supply |
 
 **Each reading has a characteristic misread.**
@@ -113,7 +113,7 @@ Claim 4 says part of every cost is set outside the deal. No motion lowers that p
 
 **The sign of a floor.** Most buyers name the problem and buy from no one. They stop at the same cost whichever seller they meet, and deal effort moves no seller's results. The buyers with the most to gain get through, unless a rule forbids the purchase outright. A buyer who chose a competitor is a lost deal. A buyer who chose nobody is this case, or the next one.
 
-**Or buyers only believe the cost is that high.** The same sign appears when the cost is within reach and the category has taught buyers otherwise. The remedy differs. A real floor takes an investment shared across deals. A mistaken belief takes one seller showing its own cost with evidence the buyer can check, which separates it from the rest. Open question 34 asks how to tell the two apart.
+**Or buyers only believe the cost is that high.** The same sign appears when the cost is within reach and the category has taught buyers otherwise. The remedy differs. A real floor takes an investment shared across deals. A mistaken belief takes one seller showing its own cost with evidence the buyer can check, which separates it from the rest. Question C asks how to tell the two apart.
 
 | Cost | What the market looks like | What lowers the floor |
 |---|---|---|
@@ -162,11 +162,11 @@ A category buyers cannot name is left out of this table. Teaching carries that c
 
 ## 8. What this does not settle
 
-- **Whether the reading of what the buyer pays today holds up.** The Constitution's Part II states it, and nobody has run it. Open question 66.
-- **How to rank two costs that are both in the way.** Open question 67 proposes time against the buyer's window as the shared scale.
-- **The consensus motion's instruments.** The incumbent qualification practice is older and better staffed than the [Bargaining Ledger](../../practice/bargaining-ledger.md).
+- **Whether the reading of what the buyer pays today holds up.** The Constitution's Part II states it, and nobody has run it. Question B.
+- **How to rank two costs that are both in the way.** Question D proposes time against the buyer's window as the shared scale.
+- **The consensus motion's instruments.** The incumbent qualification practice is older and better staffed than the [Consensus Ledger](../../practice/consensus-ledger.md).
 - **Whether a reading belongs to the deal or to a vendor.** An incumbent defending a renewal and a challenger attacking it face the same buyer with different costs, because the incumbent's work is already built in.
-- **How to tell a floor from a belief.** Open question 34.
+- **How to tell a floor from a belief.** Question C.
 
 ---
 
@@ -206,7 +206,7 @@ A team using this framework still needs a qualification standard and a conversat
 ## Related
 
 - [00-tcg-constitution.md](./00-tcg-constitution.md), claims 1 to 5 for the market and claims 6 to 9 for the deal.
-- [07-open-questions.md](./07-open-questions.md), the register section 8 points into.
+- [05-open-questions.md](./05-open-questions.md), the register section 8 points into.
 - [buyer-cost-neighbors.md](../02-research/buyer-cost-neighbors.md), where this framework agrees with its neighbors and where it differs.
 - [channel-collapse.md](../02-research/channel-collapse.md), the reachability blocker and the noise in claim 3.
 - [The Market Reading](../../practice/00-market-reading.md), the instrument that reads a market before any deal.

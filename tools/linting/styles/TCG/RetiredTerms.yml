@@ -232,8 +232,8 @@ swap:
   primary derivation: "corollary (the Constitution's derivation tiers were removed in v2.0)"
   bridge concept: "corollary (the Constitution's derivation tiers were removed in v2.0)"
   clarifying concept: "research concept (the Constitution's derivation tiers were removed in v2.0)"
-  Notable quotes: "publishing/02-tools/source-quotes.md (the research files stopped carrying quotes in 2026-09)"
-  Notable statistics: "the citation provenance audit (the research files stopped carrying statistics in 2026-09)"
+  Notable quotes: "theory/02-research/source-quotes.md (the research files stopped carrying quotes)"
+  Notable statistics: "the citation provenance audit (the research files stopped carrying statistics)"
   # Constitution v3.0 (2026-09). Axiom II's second clause: the cost of a
   # specific deal is allocated before signature, not paid. Three adversarial
   # reviews showed that under uncertainty the adaptation is done after
@@ -259,3 +259,10 @@ swap:
   # labels are written without a space, so these rows catch only the old ones.
   "[Tt]ime 0": "Time1, contracting (Constitution 7.0 renumbered the times)"
   "[Tt]ime 1": "Time2, renewal (Constitution 7.0 renumbered the times)"
+  # 2026-12 structural cleanup: renamed files and ledgers.
+  06-calibration\.md: 04-predictions-and-tests.md
+  07-open-questions\.md: 05-open-questions.md
+  bargaining-ledger\.md: consensus-ledger.md
+  enforcement-ledger\.md: implementation-ledger.md
+  Bargaining Ledger: Consensus Ledger
+  Enforcement Ledger: Implementation Ledger

@@ -12,7 +12,7 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 Version: 4.0
 Goal: Read a market at Time0, before any deal, and decide what the seller has to be built to do. The reading says whether buyers pay for the problem today, which cost stands in their way, whether a floor or a belief holds them out, whether the seller is built and paid for that cost, and one of pursue, restructure or decline. The motion an organization builds follows from this reading. It does not follow from the motion that worked for a seller in another market.
 
-**Canonical reference:** [Constitution 7.0](../theory/01-foundation/00-tcg-constitution.md), claims 1 to 5. [01-motions.md](../theory/01-foundation/01-motions.md) carries the argument behind each step.
+**Canonical reference:** [Constitution 7.1](../theory/01-foundation/00-tcg-constitution.md), claims 1 to 5. [01-motions.md](../theory/01-foundation/01-motions.md) carries the argument behind each step.
 
 | | |
 |---|---|
@@ -51,7 +51,7 @@ Read this before any cost. A buyer that does not want the change shows up as a c
 
 **Count spend on the problem under any name.** A category nobody has named still fills V1 where buyers pay for a workaround, a spreadsheet or a consultant.
 
-**Where V1 is zero,** decline. Buyers that spend nothing on the problem under any name do not want the change yet, and teaching does not supply that. A seller that teaches there anyway is making a bet. The sign that it paid is buyers beginning to pay anyone for the problem, rivals and internal builds included. [Open question 66](../theory/01-foundation/07-open-questions.md) records that this reading is untested.
+**Where V1 is zero,** decline. Buyers that spend nothing on the problem under any name do not want the change yet, and teaching does not supply that. A seller that teaches there anyway is making a bet. The sign that it paid is buyers beginning to pay anyone for the problem, rivals and internal builds included. [Question B](../theory/01-foundation/05-open-questions.md) records that this reading is untested.
 
 ---
 
@@ -85,7 +85,7 @@ Claim 2 says two things a leader can see predict the cost in the way: the workfl
 | More than one role can say no, or the buyer's rules bring in a formal body at this price (O1, O2) | Consensus, and often implementation with it | Consensus-led, or both run together |
 | None of these | None | Turnkey |
 
-Two costs in the way means both motions run. Nothing here ranks them, and [open question 67](../theory/01-foundation/07-open-questions.md) says why.
+Two costs in the way means both motions run. Nothing here ranks them, and [Question D](../theory/01-foundation/05-open-questions.md) says why.
 
 **Turnkey does not hold on its own.** A market that is cheap to enter fills with sellers whose claims sound alike (claim 3). Re-read S3 whenever the number of vendors moves.
 
@@ -108,7 +108,7 @@ One sign has two causes. Buyers name the problem and buy from no one, whichever 
 
 **A floor one seller can pay.** A certification or a place on a contract vehicle lowers the floor for this seller's deals alone. Its cost is repaid across those deals, so decide it here and not inside a deal. A rule that forbids the purchase outright leaves nothing to pay.
 
-Where this seller's own product sets the cost, lowering it is a product decision. No test yet tells a floor from a belief ([open question 34](../theory/01-foundation/07-open-questions.md)).
+Where this seller's own product sets the cost, lowering it is a product decision. No test yet tells a floor from a belief ([Question C](../theory/01-foundation/05-open-questions.md)).
 
 ---
 
@@ -176,12 +176,12 @@ An adjacent market starts partly filled. A workflow that shares typed touchpoint
 
 ## What this does not settle
 
-All four are recorded in [07-open-questions.md](../theory/01-foundation/07-open-questions.md).
+All four are recorded in [05-open-questions.md](../theory/01-foundation/05-open-questions.md).
 
-- **No worked case yet.** Item 6 records the two-market test this reading has to pass.
-- **The value reading in Step 2 is untested,** and so is the rule that spend under any name counts. Item 66.
-- **Two costs in the way are not ranked.** Item 67 proposes time against the buyer's window as the shared scale.
-- **Step 5 counts work and not money.** It cannot tell work built once from work repeated in every deal. Item 56.
+- **No worked case yet.** Question A records the two-market test this reading has to pass.
+- **The value reading in Step 2 is untested,** and so is the rule that spend under any name counts (Question B).
+- **Two costs in the way are not ranked.** Question D proposes time against the buyer's window as the shared scale.
+- **Step 5 counts work and not money.** It cannot tell work built once from work repeated in every deal (Question A).
 
 ---
 

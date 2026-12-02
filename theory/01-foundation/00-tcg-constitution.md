@@ -2,21 +2,16 @@
 title: "The Constitution of Transaction Cost Growth (TCG)"
 layer: theory
 status: active
-version: 7.0
+version: 7.1
 ---
 
 # The Constitution of Transaction Cost Growth (TCG)
 
-**Version:** 7.0
+**Version:** 7.1
 **Purpose:** To state the twelve claims everything else in this repository derives from. A buyer and a seller make three decisions in order: whether to enter a market, whether to sign, and whether to renew. Each axiom covers one of those times and asks one question of each party. Each claim carries a test that could fail. A claim that cannot be traced to one of the twelve does not belong here.
 
 > [!IMPORTANT]
 > **This document states structure and no measured quantity.** It holds no equation, threshold or rate. The one piece of accounting it relies on, that price is a transfer between the two parties, is in [02-mathematical-models.md](./02-mathematical-models.md) sections 1.1 to 1.4.
-
-> [!NOTE]
-> **The rest of the repository was rewritten around 7.0** in the trim of 2026-11-10. Where a file and this document disagree, this document governs. The proposal that set out the trim is in git history: `git show 59ab41e:TRIM-PROPOSAL.md`.
-
-Version history is at the end of this document.
 
 ---
 
@@ -105,13 +100,13 @@ A buyer that expects a later cost can stop earlier. So each row compares markets
 
 *Fails if* sellers who publish a commitment that costs them bring no more buyers into a first conversation than matched sellers who make the same claim without one. It also fails if response to every sender holds steady while message volume per buyer rises in a category.
 
-**Claim 4. Rules set a floor that no single deal lowers, and the floor favors whoever has already paid it.** A *floor* is the part of a cost set outside any deal: the volume of messages against the buyer's attention, the buyer's procurement and compliance rules, and whether anyone can attribute an outcome. No work inside one deal lowers it, because no single deal repays the work. It falls only through something shared across deals. Where a market shares that, as a standard, a mandate or a marketplace, the floor falls for every seller. Where one seller holds it, as a certification or a pre-approved contract, the floor falls for that seller's deals alone. So a seller that has already paid stands on a lower floor than its rivals, and a new rule moves a market toward the sellers that had paid beforehand. Paying gives a seller permission to sell and brings it no customers. Where no seller has paid, buyers at a floor mostly stop. The ones with the most to gain get through, unless the rule forbids the purchase outright. [information-environment.md](../02-research/information-environment.md) carries the evidence.
+**Claim 4. Rules set a floor that no single deal lowers, and the floor favors whoever has already paid it.** A *floor* is the part of a cost set outside any deal: the volume of messages against the buyer's attention, outside statutory and regulatory compliance rules, and whether anyone can attribute an outcome. Internal procurement policy differs from outside rules, because a buyer's sponsor can waive competitive bidding or internal steps as a project grows complex. No work inside one deal lowers a true floor, because no single deal repays the work. It falls only through something shared across deals. Where a market shares that, as a standard, a mandate, a rule paired with incentives that builds trust, or a marketplace, the floor falls for every seller. Where one seller holds it, as a certification or a pre-approved contract, the floor falls for that seller's deals alone. So a seller that has already paid stands on a lower floor than its rivals, and a new rule moves a market toward the sellers that had paid beforehand. Paying gives a seller permission to sell and brings it no customers. Where no seller has paid, buyers at a floor mostly stop. The ones with the most to gain get through, unless the rule forbids the purchase outright. [information-environment.md](../02-research/information-environment.md) carries the evidence.
 
 *Fails if* buyers enter no faster after a shared investment lowers a market's floor than in matched markets where no floor fell. It also fails if, after a rule raises a floor, share does not move toward sellers that had paid it beforehand.
 
 **Claim 5. A seller reaches only the buyers whose cost it is built to carry, and it pays its people for work on that cost.** What a seller builds before its first deal, the people and methods that carry one kind of cost, is something no single deal repays. Its addressable market is therefore set by what it is built to do. Deals that die at the same stage for the same reason are usually outside that reach, and coaching representatives harder does not bring them in. Pay follows the same cost. Where little is in the way, pay rewards fast movement from search to contract. Where implementation is in the way, part of the pay waits until the implementation confirms the scope. That holds only where the seller has defined what a complete discovery is. Where it has not, the representative is not paid on an outcome they cannot affect.
 
-*Fails if* sellers entering from an adjacent market, with the organization already built, enter at contract values no lower than sellers who must build it. It also fails if, where discovery is defined, representatives paid partly on confirmed scope produce as many scope changes after signature as representatives paid on bookings alone.
+*Fails if* sellers built to carry a market's cost convert and retain buyers stopped at that cost no better than sellers entering the same segment without that organization built. It also fails if, where discovery is defined, representatives paid partly on confirmed scope produce as many scope changes after signature as representatives paid on bookings alone.
 
 ---
 
@@ -125,7 +120,7 @@ A buyer that expects a later cost can stop earlier. So each row compares markets
 
 *Fails if* discovery, staging and a joint plan before signature raise close rates and renewal as much for plug-in purchases as for built-in ones.
 
-**Claim 7. Implementation is a fear at Time1, and it acts through the buyer's own people.** The work comes at Time2. At Time1 the buyer holds only an expectation of it, and each decision role asks what the change does to its own budget, headcount and standing. A buyer that cannot buy alone looks for the reasons its colleagues will say no, and a demonstration aimed at one person hands it more of them. So the seller invites the organization's scrutiny. It collects each role's objection apart, before any room convenes, and it walks the buyer through how the project would fail before anyone signs. Some deals die under that scrutiny. Each death counts against the practice, which has to earn it back in what the surviving deals keep. An agreement between the two firms binds the buyer that signs it. It does not bind the role whose budget the change cuts. So the arrangement answers each role by its position, which a successor inherits, and a sponsor with something riding on the outcome holds it together. [buying-center-dynamics.md](../02-research/buying-center-dynamics.md) carries the evidence, and the [Bargaining Ledger](../../practice/bargaining-ledger.md) is the instrument.
+**Claim 7. Implementation is a fear at Time1, and it acts through the buyer's own people.** The work comes at Time2. At Time1 the buyer holds only an expectation of it, and each decision role asks what the change does to its own budget, headcount and standing. A buyer that cannot buy alone looks for the reasons its colleagues will say no, and a demonstration aimed at one person hands it more of them. So the seller invites the organization's scrutiny. It collects each role's objection apart, before any room convenes, and it walks the buyer through how the project would fail before anyone signs. Some deals die under that scrutiny. Each death counts against the practice, which has to earn it back in what the surviving deals keep. An agreement between the two firms binds the buyer that signs it. It does not bind the role whose budget the change cuts. So the arrangement answers each role by its position, which a successor inherits, and a sponsor with something riding on the outcome holds it together. [buying-center-dynamics.md](../02-research/buying-center-dynamics.md) carries the evidence, and the [Consensus Ledger](../../practice/consensus-ledger.md) is the instrument.
 
 *Fails if* roles at buyers that cannot buy alone, asked one to one, object to what the change does to their own budget, headcount or standing no more often on built-in purchases than on plug-in ones. It also fails if, among buyers that cannot buy alone, deals where the seller collected each role's objection before a group demonstration keep no more revenue at first renewal, per deal opened, than deals led with the demonstration.
 
@@ -157,7 +152,7 @@ The exposure follows the investment, buyer or seller. Whoever built more of what
 
 *Fails if*, after a rule opens access that sellers had restricted, sellers whose buyers built workflows with them lose buyers as fast as sellers whose retention rested on the restriction.
 
-**Claim 12. Where both sides build something specific, a contract built for partnership does what a discount cannot.** No contract foresees everything, and proof before signature shows what a seller can do without binding what either side does once the other cannot easily leave. So before either side builds, the two settle who carries which risk, in stages, with a point at each stage where either can stop at a known price. The stages run in both directions: the buyer's payments follow proof, and the seller's engineering follows a commitment from the buyer. They also sign one outcome measure, a number in the buyer's own terms, and agree a standing review for what nobody can foresee. A plan of that kind gives both sides something to lose by walking away, and a discount changes the price once. The plan rests on a renewal that either side can decline. A built-in purchase that happens once has none, so the seller finds a structure that recurs, or the safeguard comes from outside the pair as fixed scope, acceptance a third party judges, or escrow. Contract terms are one layer beside trust and the norms of the relationship, and the layers mostly work together (Poppo and Zenger 2002). None of this belongs on a plug-in purchase. The [Enforcement Ledger](../../practice/enforcement-ledger.md) builds the plan.
+**Claim 12. Where both sides build something specific, a contract built for partnership does what a discount cannot.** No contract foresees everything, and proof before signature shows what a seller can do without binding what either side does once the other cannot easily leave. So before either side builds, the two settle who carries which risk, in stages, with a point at each stage where either can stop at a known price. The stages run in both directions: the buyer's payments follow proof, and the seller's engineering follows a commitment from the buyer. They also sign one outcome measure, a number in the buyer's own terms, and agree a standing review for what nobody can foresee. A plan of that kind gives both sides something to lose by walking away, and a discount changes the price once. The plan rests on a renewal that either side can decline. A built-in purchase that happens once has none, so the seller finds a structure that recurs, or the safeguard comes from outside the pair as fixed scope, acceptance a third party judges, or escrow. Contract terms are one layer beside trust and the norms of the relationship, and the layers mostly work together (Poppo and Zenger 2002). None of this belongs on a plug-in purchase. The [Implementation Ledger](../../practice/implementation-ledger.md) builds the plan.
 
 *Fails if* built-in deals whose staged plan and stop points were agreed before anything was built keep no more revenue at renewal than matched built-in deals without one. The comparison keeps each deal in the arm it was agreed into.
 
@@ -167,7 +162,7 @@ The exposure follows the investment, buyer or seller. Whoever built more of what
 
 Ask in order, because each question assumes the one before it.
 
-1. **Does the buyer pay for the problem today?** Staff time on a workaround, an incumbent tool or a consultant shows the change is worth something to it. Count spend on the problem under any name, so a category nobody has named still passes where buyers pay for a workaround. Without that, no cost reading applies, and teaching does not supply it, by the second standing assumption. A buyer with no people free differs from a purchase with no priority. The test is the seller taking the named work off the buyer. A buyer with no people free then commits a date or a sponsor's time, and a purchase with no priority gets neither. The [Market Reading](../../practice/00-market-reading.md) and the [Deal Triage Calculator](../../practice/deal-triage-calculator.md) ask it first, and the reading is untested ([07-open-questions.md](./07-open-questions.md) item 66).
+1. **Does the buyer pay for the problem today?** Staff time on a workaround, an incumbent tool or a consultant shows the change is worth something to it. Count spend on the problem under any name, so a category nobody has named still passes where buyers pay for a workaround. Without that, no cost reading applies, and teaching does not supply it, by the second standing assumption. A buyer with no people free differs from a purchase with no priority. The test is the seller taking the named work off the buyer. A buyer with no people free then commits a date or a sponsor's time, and a purchase with no priority gets neither. The [Market Reading](../../practice/00-market-reading.md) and the [Deal Triage Calculator](../../practice/deal-triage-calculator.md) ask it first, and the reading is untested ([05-open-questions.md](./05-open-questions.md) Question B).
 2. **Time0. Which cost is in the way in this market, and is the seller built for it?** Claims 1 to 5.
 3. **Time1. Is the purchase plug-in or built-in, has the organization's scrutiny been invited, and is the seller's spending showing the buyer what it will face?** Claims 6 to 9.
 4. **Time2. Did it work here, and what did the two sides settle before they built?** Claims 10 to 12.
@@ -189,31 +184,13 @@ Ask in order, because each question assumes the one before it.
 | 11 | Control mistaken for a moat | Retention resting on what the buyer cannot take with it |
 | 12 | Unallocated | Something specific built with no stages or stop points agreed |
 
-A stall that matches none of these means the table is incomplete, which is worth recording in [07-open-questions.md](./07-open-questions.md).
+A stall that matches none of these means the table is incomplete, which is worth recording in [05-open-questions.md](./05-open-questions.md).
 
 ---
 
-## Version History
+## Version
 
-**Current version: 7.0.** The framework's version tracks this document's, and the root README footer must agree, which `check_frontmatter.py` enforces.
-
-<!-- vale TCG.RetiredTerms = NO -->
-| Version | Date | Change |
-|---|---|---|
-| 7.0 | 2026-11 | Rewritten around twelve claims the author holds, at three times with both parties at each: Time0 the market, Time1 contracting, Time2 renewal. Earlier versions called the deal "time 0" and the relationship "time 1". Each cost gains a home time. Conditions run forward and expectations run backward. Plug-in and built-in name the two kinds of purchase. Pay follows the cost in the way. Retired: positions, the two thresholds per cost, the gate, the two conditions as equations in this document, the three-way split of value, drift rates, the bond condition, the governance forms as a table, and all but one failure mode per claim. The trim proposal records the reasoning (`git show 59ab41e:TRIM-PROPOSAL.md`), and 6.4 is in git history. Amended on 2026-11-10, when the seller surplus model, the governance forms and the derivation file were folded in: claims 3, 5, 7, 9, 11 and 12 each gained the sentences from those files that the claim needs. Amended on 2026-11-11: the tests of claims 1 and 2 were restated around where buyers stop, claim 2's text and table gained the place where more buyers stop under each reading, *built for* was defined, and Part II's first question gained the two statements open question 66 owed. The tests of claims 7, 8 and 10 were restated the same day. Claim 7 now tests what a role's objection is about and counts the deals that die under scrutiny. Claim 8 tests a discount against the buyer's approval thresholds, and drops the test on renewal after a discount. Claim 10 reads the signed outcome measure where it read the implementation plan. The premise gained four statements on how the costs relate: fit in the buyer's own environment is implementation, implementation has three parts and is wider than a transaction cost, consensus is who must agree and implementation is what must work, and the work runs in the order of the home times. Claim 4 gained one definition of a floor, which no single deal lowers and which falls for every seller or for one seller's deals. The premise gained a rule that forbids as the one wall, and outside funding as a reason a market looks easier to sell into than it is. A second review the same day found contradictions in the new wording, and they were fixed. The premise now says both fears reach the deal before signature as a role that will not agree, so implementation acts as consensus at Time1. Claim 8's first test compares a discount that crosses no approval threshold with no offer. Claim 12 states the outcome measure that claim 10's test reads. Claim 4 says buyers stop at a floor where no seller has paid it. Claim 10's test reads use before the renewal decision where no outcome measure was signed or no review is held. |
-| 6.4 | 2026-11 | The research review's fourth response. Exposure sets what a failure costs and makes leaving costly, so a buyer's failing fit shows as stalled use and contraction before churn. Hold-up grows once one side's exposure outgrows the other's stake. Outside exits are out of scope, contracts are one layer beside trust and norms, and maintenance goes where it moves an account most. Two falsifiers restated, open questions 62 to 65 filed. Amended on 2026-11-09 for the review's fifth and sixth responses: default edges frozen for tests that read them, Coase credited with the cost of using the market and the participation question with Akerlof and search theory, and Attewell, Walton and McKersie, Bagwell, Hauser and Wernerfelt, and Dixon and McKenna credited. |
-| 6.3 | 2026-11 | The research review's third response. The tightest cost is where the sale starts and names the motion. Which cost the seller works first is a separate rule, with the tightest first as its default special case, and Axiom II's first falsifier tests the rule's unit-cost term. Persuasion costs the joint condition what it spends, and price cancels in each deal but changes which deals occur. Open question 61 is filed. |
-| 6.2 | 2026-11 | After the 2026-11-09 research review. The gate reads each cost's demand in its payer's own units, against the payer's capacity and that capacity plus what the seller or others can move off it, read before the outcome. What the work costs is a separate quantity, so no threshold moves with price. Non-compensation follows from capacity specific to each payer, and costs one payer carries are tested together. |
-| 6.1 | 2026-11 | After three adversarial reviews and a convergence check. Seller spending does two jobs, raising what the deal creates or letting it go ahead, and is recovered through the relationship or the deals it unlocks. The seller's limit rests on what it builds before any deal. Hold-up is a transfer, costly through deterred investment and a wedge of unshared fear. Seven falsifiers are restated so each can fail. The practice layer was rebuilt from 6.1 by 2026-11-09, and the 5.0, 6.0 and practice rebuild proposals retired to git history (`git show b5b3386:<file>`). |
-| 6.0 | 2026-11 | The axioms answer three questions at three levels: market, deal at time 0, relationship at time 1. A premise states the three costs, the seller absorbing them, and that each party acts on what it can check. The seller's limit and cost floor move to Axiom I and the motion to Axiom II. Axiom III contracts what can be foreseen and plans a review for what cannot. The derivations table leaves, and the stall reading moves to the Deal Triage Calculator. |
-| 5.2 | 2026-11 | Each cost gains a recognized cost, the buyer's estimate before it meets the seller, and participation is decided on it. The unshown failure mode and the category prior are added. |
-| 5.1 | 2026-11 | The share settled in advance rises with the imbalance in what the parties have sunk. Coupling, the two kinds of drift, account management and the stakes for agents are stated. |
-| 5.0 | 2026-11 | Value splits three ways, the costs become non-compensatory, the cost floor is added, and Axiom III widens to what a party cannot verify or enforce. |
-| 4.1 | 2026-10 | A guarantee is part transfer and part verification. |
-| 4.0 | 2026-10 | The axioms are restated as three decisions in time order, with Dahlman's names, a participation threshold per cost, two conditions in which price cancels, and the Law of Future Cost. Turnkey becomes a market condition, and Structural, the summed level and seat retire. |
-<!-- vale TCG.RetiredTerms = YES -->
-
-Versions 1.0 to 3.0, and the nineteen revisions made under the earlier name, are in the git history: `git log -- theory/01-foundation/00-tcg-constitution.md`, then `git show <commit>:theory/01-foundation/00-tcg-constitution.md`. `RetiredTerms.yml` cites those version numbers when it records what each one retired.
+**Current version: 7.1.** The framework's version tracks this document's, and the root README footer must agree, which `check_frontmatter.py` enforces.
 
 ---
 
@@ -223,12 +200,12 @@ Versions 1.0 to 3.0, and the nineteen revisions made under the earlier name, are
 - [01-motions.md](./01-motions.md)
 - [02-mathematical-models.md](./02-mathematical-models.md)
 - [03-glossary-and-notation.md](./03-glossary-and-notation.md)
-- [06-calibration.md](./06-calibration.md)
-- [07-open-questions.md](./07-open-questions.md)
+- [04-predictions-and-tests.md](./04-predictions-and-tests.md)
+- [05-open-questions.md](./05-open-questions.md)
 
 **Academic backing:** [00-reading-guide.md](../02-research/00-reading-guide.md) maps each research file to what it backs.
 
 **Field operationalization:**
 - Time0, reading a market → [00-market-reading.md](../../practice/00-market-reading.md)
-- Time1, reading a deal → [deal-triage-calculator.md](../../practice/deal-triage-calculator.md), [bargaining-ledger.md](../../practice/bargaining-ledger.md), [enforcement-ledger.md](../../practice/enforcement-ledger.md)
+- Time1, reading a deal → [deal-triage-calculator.md](../../practice/deal-triage-calculator.md), [consensus-ledger.md](../../practice/consensus-ledger.md), [implementation-ledger.md](../../practice/implementation-ledger.md)
 - Time2, the handoff, the review and renewal → [adoption-review.md](../../practice/adoption-review.md)

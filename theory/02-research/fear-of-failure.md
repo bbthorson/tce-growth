@@ -64,6 +64,6 @@ The corollary matters more than the theorem. An investment split into stages, ea
 - **Claim 8.** A discount adds to the gain. A commitment the seller would not make if it expected to fail removes part of the loss, and section 2 says the loss is the heavier side. Urgency tactics fail for the same reason: they press on the gain while the buyer is looking at the loss.
 - **Claims 6 and 12.** Section 3 is the theory under the staged plan. Stages with a stop point at a known price are options to stop. Dixon and McKenna's remedy for indecision, limited and reversible commitments, is the same idea from practice, and the Constitution credits them at Axiom II. On a plug-in purchase the trial already gives the buyer that option, which is why claim 6 says a staged plan adds nothing there.
 - **Claim 9.** Boehm and Basili's cost multiplier is the software form of work skipped at Time1 growing at Time2.
-- **Open question 59.** Staw's escalation of commitment is why a sponsor with a stake is a party to the dispute it is asked to judge.
+- **Question G.** Staw's escalation of commitment is why a sponsor with a stake is a party to the dispute it is asked to judge.
 
-**Quotes and statistics.** Citable passages from these sources are collected in [source-quotes.md](../../publishing/02-tools/source-quotes.md). The numbers are recorded, with provenance, in the [citation audit](./audits/citation-provenance-audit.md).
+**Quotes and statistics.** Citable passages from these sources are collected in [source-quotes.md](./source-quotes.md). The numbers are recorded, with provenance, in the [citation audit](./audits/citation-provenance-audit.md).

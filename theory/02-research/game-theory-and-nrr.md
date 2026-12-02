@@ -29,4 +29,4 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 - **Claim 12.** A renewal that either side can decline is what gives both sides something to lose. Axelrod's condition says the future has to weigh enough for cooperation to pay, and a built-in purchase that happens once has no such future.
 - **Claim 3.** The same logic covers whoever recommends a seller. A channel or analyst paid on referral loses nothing when a bad recommendation passes.
 
-**Quotes and statistics.** Citable passages from this source are collected in [source-quotes.md](../../publishing/02-tools/source-quotes.md). Its numbers are recorded, with provenance, in the [citation audit](./audits/citation-provenance-audit.md).
+**Quotes and statistics.** Citable passages from this source are collected in [source-quotes.md](./source-quotes.md). Its numbers are recorded, with provenance, in the [citation audit](./audits/citation-provenance-audit.md).

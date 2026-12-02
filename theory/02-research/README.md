@@ -22,7 +22,7 @@ Each research file follows one shape:
 - **Abstract.** What the work finds, in a few sentences.
 - **Key claims.** What the work establishes.
 - **Supports in TCG.** Which claim the work backs, cited by number, with one line on the connection.
-- **Quotes and statistics.** A pointer. Citable passages live in [`publishing/02-tools/source-quotes.md`](../../publishing/02-tools/source-quotes.md), and every number has a row in the audit below.
+- **Quotes and statistics.** A pointer. Citable passages live in [source-quotes.md](./source-quotes.md), and every number has a row in the audit below.
 
 Research files keep the economists' words where they discuss a paper: *specific* for what the Constitution calls built-in, and Dahlman's names for his three costs.
 
@@ -34,8 +34,7 @@ Research files keep the economists' words where they discuss a paper: *specific*
 
 | Type of content | Where it lives |
 |---|---|
-| Citations, abstracts and the claims each backs | **`theory/02-research/`** (this directory) |
+| Citations, abstracts, citable passages and the claims each backs | **`theory/02-research/`** (this directory) |
 | The claims themselves | [`../01-foundation/00-tcg-constitution.md`](../01-foundation/00-tcg-constitution.md) |
-| Predictions waiting on data | [`../01-foundation/06-calibration.md`](../01-foundation/06-calibration.md) |
-| Analysis of one deal or event | Not kept in the repo. The trenches protocol in [`../../publishing/02-tools/writing-protocols.md`](../../publishing/02-tools/writing-protocols.md) is how to run one |
-| Published commentary | [`../../publishing/02-tools/style-references/`](../../publishing/02-tools/style-references/) |
+| Predictions waiting on data | [`../01-foundation/04-predictions-and-tests.md`](../01-foundation/04-predictions-and-tests.md) |
+| Public-data empirical tests | [`../../empirical/`](../../empirical/) |

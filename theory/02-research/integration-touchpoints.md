@@ -42,7 +42,7 @@ What is healthcare-specific is the weight on each type. Writeback into a chart c
 - **Claim 6.** A touchpoint built for one buyer is worth less anywhere else, so a purchase that needs one is built-in. A connector the seller reuses across customers is not, by claim 11. "Integration depth follows value" is the buyer's side of it: a buyer builds in proportion to what the product is worth to it.
 - **Claims 9 and 12.** The minimum viable integration is the first stage of a staged plan. It is the smallest touchpoint set that lets the buyer check the value, and the two later types arrive as later stages.
 - **Claim 11.** That integrated applications stay live at a higher rate is consistent with lock-in earned by building together. Persistence alone cannot tell that from lock-in made by control, and Keeler gives no figure.
-- **Enforcement Ledger.** The reference workflow's touchpoints are the ledger's rows, and the Map column fills per typed touchpoint.
+- **Implementation Ledger.** The reference workflow's touchpoints are the ledger's rows, and the Map column fills per typed touchpoint.
 - **Reading an adjacent market.** Two workflows share a step only if the steps are typed the same way. Touchpoint types are that typing, and they are what lets an adjacent market inherit rows of the Market Reading by count and not by judgment.
 
 **Status.** The taxonomy is a practitioner's own, and it is recorded as such. The generalization beyond healthcare is the framework's claim, shown on three systems of record and tested on none.

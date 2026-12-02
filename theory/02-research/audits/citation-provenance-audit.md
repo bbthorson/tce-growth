@@ -16,7 +16,7 @@ status: active
 - **Abstract only.** A peer-reviewed source read at its abstract. Cite the direction and not the size until someone reads the paper.
 - **Unverified.** No primary source is confirmed. Do not cite externally.
 
-**Last reviewed:** 2026-11-10, for the trim. The file now holds only figures that a file in `theory/` cites today. Rows for figures cited nowhere, the retired coefficient, the untraced lists and the vendor figures from the 2026-11 adversarial review left with the files that carried them. They are in git history, so a later citation can recover the trace: `git show b449f40:theory/02-research/audits/citation-provenance-audit.md`.
+**Last reviewed:** 2026-12-01. This file holds only figures currently cited in `theory/`.
 
 ---
 
@@ -64,7 +64,15 @@ status: active
 
 | Statistic | Cited in | Primary source | Status |
 |---|---|---|---|
-| Customers acquired on a deeper discount bought again less, at a newspaper and an online grocer | [Constitution, claim 8](../../01-foundation/00-tcg-constitution.md), [02-mathematical-models.md](../../01-foundation/02-mathematical-models.md) section 1.3, [value-and-persuasion.md](../value-and-persuasion.md) | Lewis (2006), *Journal of Marketing Research* | **Abstract only.** Cited for the direction. Check at the primary whether the effect is selection or the step up to full price at renewal before citing it further. |
+| Customers acquired on a deeper discount bought again less (35% acquisition discount yielded ~half the long-term value), at a newspaper and an online grocer | [Constitution, claim 8](../../01-foundation/00-tcg-constitution.md), [02-mathematical-models.md](../../01-foundation/02-mathematical-models.md) section 1.3, [value-and-persuasion.md](../value-and-persuasion.md) | Lewis (2006), "Customer Acquisition Promotions and Customer Asset Value," *Journal of Marketing Research*, 43(2), 195–203 | **Abstract only.** Verified at the published abstract. Framed around customer uncertainty/selection; check full text before generalizing to B2B software. |
+| Nonlinear commission gaming cost an enterprise software vendor 6% to 8% of revenue via timing and discounting | [value-and-persuasion.md](../value-and-persuasion.md) section 6 | Larkin (2014), "The Cost of High-Powered Incentives: Employee Gaming in Enterprise Software Sales," *Journal of Labor Economics*, 32(2), 199–227 | **Abstract only.** Verified at the published abstract and Table III summary (412 salespeople, 4,609 salesperson-quarters). |
+
+## Regulation and adoption
+
+| Statistic | Cited in | Primary source | Status |
+|---|---|---|---|
+| State privacy rules restricting hospital disclosures reduced aggregate EMR adoption by more than 24% | [04-predictions-and-tests.md](../../01-foundation/04-predictions-and-tests.md) (P4) | Miller & Tucker (2009), "Privacy Protection and Technology Diffusion: The Case of Electronic Medical Records," *Management Science*, 55(7), 1077–1093 | **Abstract only.** Verified at the published abstract; mechanism is suppression of network externalities. |
+| Privacy regulation paired with incentives produced an 11% net increase in operational health information exchanges (while privacy regulation alone hurt HIEs) | [04-predictions-and-tests.md](../../01-foundation/04-predictions-and-tests.md) (P4) | Adjerid, Acquisti, Telang, Padman & Adler-Milstein (2016), "The Impact of Privacy Regulation and Technology Incentives: The Case of Health Information Exchanges," *Management Science*, 62(4), 1042–1063 | **Primary named.** Verified via CMU/Notre Dame release summarizing published results; full paper paywalled. |
 
 ## Product adoption
 
@@ -85,9 +93,9 @@ status: active
 
 - Larkin (2014) is cited in [value-and-persuasion.md](../value-and-persuasion.md) for the direction of its finding. The paper was read at the abstract, so its size is not quoted.
 - CFIR's count of 19 earlier theories, in [implementation-science.md](../implementation-science.md), is from Damschroder et al. (2009) and has not been checked against the paper.
-- The results in [sat-threshold-test.md](../sat-threshold-test.md) are the repository's own measurements. The script and counts in `models/` reproduce them.
+- The results in [sat-threshold-test.md](../sat-threshold-test.md) are the repository's own measurements. The script and counts in `empirical/` reproduce them.
 - Schiebler, Lee and Brodbeck (2026), a meta-analysis of expectation and disconfirmation in *Journal of the Academy of Marketing Science*, is cited qualitatively in [value-and-persuasion.md](../value-and-persuasion.md) and marked unconfirmed there. Not located at the primary.
-- The sources listed in section 4 of [06-calibration.md](../../01-foundation/06-calibration.md) reached the repository through outside reviews. No file quotes a figure from them. Open the paper before any file does.
+- The sources listed in section 4 of [04-predictions-and-tests.md](../../01-foundation/04-predictions-and-tests.md) reached the repository through outside reviews. No file quotes a figure from them. Open the paper before any file does.
 
 ## Maintaining this file
 

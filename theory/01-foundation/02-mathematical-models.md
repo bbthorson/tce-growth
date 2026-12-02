@@ -12,9 +12,6 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 **Version:** 3.0
 **Purpose:** To show the one piece of accounting the [Constitution](./00-tcg-constitution.md) relies on: price is a transfer. What leaves the buyer arrives at the seller, so a discount changes the split and leaves the work of buying the same size. Claim 8 states the result, and this file derives it.
 
-> [!NOTE]
-> **This file used to be longer.** Version 2.0 specified forms for the gaps, the consensus cost, urgency decay, future loss and the thresholds, in sections 1.5 to 9. The trim retired them on 2026-11-10, because only this result serves a claim. A reference elsewhere to one of those sections means version 2.0: `git show 0e13ebf:theory/01-foundation/02-mathematical-models.md`.
-
 Nothing here is measured. The two conditions structure an argument, and they forecast nothing.
 
 ---

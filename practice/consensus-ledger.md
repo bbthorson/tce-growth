@@ -1,5 +1,5 @@
 ---
-title: "The Bargaining Ledger"
+title: "The Consensus Ledger"
 layer: practice
 status: active
 version: 2.0
@@ -7,18 +7,18 @@ operationalizes: [axiom-1, axiom-2]
 canonical_source: theory/01-foundation/00-tcg-constitution.md
 ---
 
-# The Bargaining Ledger
+# The Consensus Ledger
 
 Version: 2.0
 Goal: On one deal, collect each decision role's objection apart, answer it in the arrangement, and name who inside the buyer holds the decision together. The ledger is two documents: a **private decision-role map**, filled one to one and never shared, and a **shared arrangement record**, which lists terms and names no role.
 
-**Canonical reference:** [Constitution 7.0](../theory/01-foundation/00-tcg-constitution.md), claim 7. Implementation is a fear at Time1, and it acts through the buyer's own people, so the seller invites the organization's scrutiny before anyone signs. Claim 2 for why a complex organization means more roles that can say no, and claim 8 for the spend threshold that removes an approver.
+**Canonical reference:** [Constitution 7.1](../theory/01-foundation/00-tcg-constitution.md), claim 7. Implementation is a fear at Time1, and it acts through the buyer's own people, so the seller invites the organization's scrutiny before anyone signs. Claim 2 for why a complex organization means more roles that can say no, and claim 8 for the spend threshold that removes an approver.
 
 | | |
 |---|---|
-| **Inputs** | A [Deal Triage Calculator](./deal-triage-calculator.md) reading. The [Enforcement Ledger](./enforcement-ledger.md)'s rows, where the purchase is built-in. |
+| **Inputs** | A [Deal Triage Calculator](./deal-triage-calculator.md) reading. The [Implementation Ledger](./implementation-ledger.md)'s rows, where the purchase is built-in. |
 | **Outputs** | The decision-role map, the roles still open, the arrangement record, and the sponsor who holds it together. |
-| **Next step** | The arrangement's terms go into the Enforcement Ledger's Stage rows or the contract. The map is re-read in the [Sustaining Adoption Review](./adoption-review.md). |
+| **Next step** | The arrangement's terms go into the Implementation Ledger's Stage rows or the contract. The map is re-read in the [Sustaining Adoption Review](./adoption-review.md). |
 | **Owner** | The account executive, where part of their pay waits on the implementation under claim 5, or a reviewer for whom it does. The map stays with the seller's account team. |
 
 > [!IMPORTANT]
@@ -34,11 +34,11 @@ A row is a decision role, a position defined by its relation to the workflow and
 
 **Build the list from three sources.**
 
-1. **The steps.** For each row of the Enforcement Ledger, the roles that run, own, pay for and police it. The touchpoint type predicts who polices it: writeback brings whoever owns the record and whoever polices it, enrollment brings whoever owns the operation, foundational sync brings whoever owns master data, and shared context brings security. Add whoever pays.
+1. **The steps.** For each row of the Implementation Ledger, the roles that run, own, pay for and police it. The touchpoint type predicts who polices it: writeback brings whoever owns the record and whoever polices it, enrollment brings whoever owns the operation, foundational sync brings whoever owns master data, and shared context brings security. Add whoever pays.
 2. **The impositions.** Each divergent step that forces a practice on whoever runs it adds that role, because it objects. A divergence the buyer accepts or works around adds no veto.
 3. **The buyer's rules.** The formal bodies its rules require at this deal's size: procurement above a spend threshold, security review above a data class, legal, a board above a commitment. Each counts through its occupant, the analyst or manager who runs it, with its lead time recorded. Record each threshold. Splitting or ramping a deal under one removes the body's veto and leaves its concern behind, so the role stays a row with its reservation open.
 
-**Read the list again after the Enforcement Ledger's Test.** Each role added brings requirements, and a requirement the product does not meet is a new divergent row there, which may impose on a further role. Repeat until a pass adds no role.
+**Read the list again after the Implementation Ledger's Test.** Each role added brings requirements, and a requirement the product does not meet is a new divergent row there, which may impose on a further role. Repeat until a pass adds no role.
 
 ---
 
@@ -102,7 +102,7 @@ Report the open roles by name and as a count of the roles that can say no. Three
 
 An agreement between the two firms binds the buyer that signs it. It does not bind the role whose budget the change cuts. So where consensus is the cost in the way, or a role that can say no loses, the deal needs three things inside the buyer (claim 7).
 
-- **A sponsor with something riding on the outcome:** an executive whose own measure moves with the initiative. [Open question 59](../theory/01-foundation/07-open-questions.md) records the limit: such a sponsor is a party to the disputes it settles.
+- **A sponsor with something riding on the outcome:** an executive whose own measure moves with the initiative. [Question G](../theory/01-foundation/05-open-questions.md) records the limit: such a sponsor is a party to the disputes it settles.
 - **An answer for each role that loses:** a term under which what the role gains as adoption proceeds covers what it loses. Where no term can answer a role, whoever holds authority over it overrules it in writing. That written decision closes the role for the count above. The map keeps it marked as overruled, because its occupant can still stall the work after signature.
 - **Commitments written against roles and not people,** so a successor inherits each term and states again.
 
@@ -133,4 +133,4 @@ An agreement between the two firms binds the buyer that signs it. It does not bi
 
 - **Theory:** [Constitution](../theory/01-foundation/00-tcg-constitution.md), claim 7, with claim 2 for the organization and claim 5 for pay.
 - **Research:** [buying-center-dynamics.md](../theory/02-research/buying-center-dynamics.md), [tce-empirical-record.md](../theory/02-research/tce-empirical-record.md).
-- **Beside it:** the [Enforcement Ledger](./enforcement-ledger.md), whose rows seed this one, and the [Deal Triage Calculator](./deal-triage-calculator.md).
+- **Beside it:** the [Implementation Ledger](./implementation-ledger.md), whose rows seed this one, and the [Deal Triage Calculator](./deal-triage-calculator.md).
