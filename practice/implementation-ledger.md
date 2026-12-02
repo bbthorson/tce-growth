@@ -1,5 +1,5 @@
 ---
-title: "The Enforcement Ledger"
+title: "The Implementation Ledger"
 layer: practice
 status: active
 version: 2.0
@@ -7,12 +7,12 @@ operationalizes: [axiom-2, axiom-3]
 canonical_source: theory/01-foundation/00-tcg-constitution.md
 ---
 
-# The Enforcement Ledger
+# The Implementation Ledger
 
 Version: 2.0
 Goal: On one built-in deal, find out what each side does not know about the other, and settle who carries which risk before either side builds. One ledger, one row per workflow step, shared in full with the buyer. It grows a column at each of three stages: **Map**, which the field calls the Blueprint, **Test**, the Red Team, and **Stage**, the Mutual Implementation Plan. Maintain runs after signature in the [Sustaining Adoption Review](./adoption-review.md).
 
-**Canonical reference:** [Constitution 7.0](../theory/01-foundation/00-tcg-constitution.md). Claim 9 for Map: discovery skipped at Time1 returns at Time2 and grows. Claim 7 for Test: the seller walks the buyer through how the project would fail before anyone signs. Claim 12 for Stage: the two sides settle who carries which risk, in stages, with a point at each where either can stop at a known price.
+**Canonical reference:** [Constitution 7.1](../theory/01-foundation/00-tcg-constitution.md). Claim 9 for Map: discovery skipped at Time1 returns at Time2 and grows. Claim 7 for Test: the seller walks the buyer through how the project would fail before anyone signs. Claim 12 for Stage: the two sides settle who carries which risk, in stages, with a point at each where either can stop at a known price.
 
 | | |
 |---|---|
@@ -22,7 +22,7 @@ Goal: On one built-in deal, find out what each side does not know about the othe
 | **Owner** | The account executive and solutions engineer, with the buyer's technical lead. The buyer's skeptic judges Test. |
 
 > [!IMPORTANT]
-> **The ledger is the buyer's as much as the seller's,** and a buyer column the seller filled alone is a map of the seller's guesses. The empty cells show what the seller does not know. What the change does to a person's budget, headcount or standing does not go here. It belongs in the private decision-role map of the [Bargaining Ledger](./bargaining-ledger.md), which this ledger's rows seed.
+> **The ledger is the buyer's as much as the seller's,** and a buyer column the seller filled alone is a map of the seller's guesses. The empty cells show what the seller does not know. What the change does to a person's budget, headcount or standing does not go here. It belongs in the private decision-role map of the [Consensus Ledger](./consensus-ledger.md), which this ledger's rows seed.
 
 **Do not run it on a plug-in purchase.** A *plug-in* purchase works on arrival, and a *built-in* one has either side build something that is worth less anywhere else. Where the triage's three plug-in tests hold, the buyer verifies by trying, and running this ledger is claim 6's over-built failure.
 
@@ -33,7 +33,7 @@ Goal: On one built-in deal, find out what each side does not know about the othe
 Three entries above the rows, written before Map and carried to the Adoption Review:
 
 - **The economic event:** the trigger, dated, and the cost of inaction sized in the buyer's own words. If the seller said it to the buyer, it is not evidenced.
-- **The named roles:** the sponsor, the champion, and the skeptic who judges Test, named before Test: the person whose own work or budget the integration lands on. Names only. What the change does to each of them belongs in the [Bargaining Ledger](./bargaining-ledger.md).
+- **The named roles:** the sponsor, the champion, and the skeptic who judges Test, named before Test: the person whose own work or budget the integration lands on. Names only. What the change does to each of them belongs in the [Consensus Ledger](./consensus-ledger.md).
 - **The declared limits** (below).
 
 ## The rows

@@ -12,7 +12,7 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 Version: 10.0
 Goal: Read one deal at Time1, under its market reading. Five questions, in order. Does this buyer pay for the problem? Is its workflow settled? Is the purchase plug-in or built-in? Which cost is in the way? What must the seller's spending do? The answers route the deal to an instrument.
 
-**Canonical reference:** [Constitution 7.0](../theory/01-foundation/00-tcg-constitution.md), claims 6 to 9, with claim 2 read on one buyer and claim 12 for what a built-in purchase settles before anyone builds. The Constitution's Part II asks the same questions of a stall, in the same order.
+**Canonical reference:** [Constitution 7.1](../theory/01-foundation/00-tcg-constitution.md), claims 6 to 9, with claim 2 read on one buyer and claim 12 for what a built-in purchase settles before anyone builds. The Constitution's Part II asks the same questions of a stall, in the same order.
 
 | | |
 |---|---|
@@ -45,7 +45,7 @@ A buyer's statement that it wants the change is a claim until it costs the buyer
 
 **The mandate.** Is there a named executive sponsor, and is money allocated to this initiative? Read it apart from the decision roles, and re-read it whenever an occupant changes. A mandate that dissolves overrides every role, and its loss usually arrives looking like one person's departure.
 
-This step is new and untested ([open question 66](../theory/01-foundation/07-open-questions.md)).
+This step is new and untested ([Question B](../theory/01-foundation/05-open-questions.md)).
 
 ---
 
@@ -56,7 +56,7 @@ Classify the buyer's workflow for the problem being solved. A count of exception
 | Reading | Condition | Evidence | Route |
 |---|---|---|---|
 | **Not settled** | No written procedure. Steps vary by person. | Ask three people to describe the workflow and get three different answers. | **Teach.** The buyer cannot yet name what it is buying. Give it a hypothesis about its own workflow, or a paid workshop to define it. Proof of fit has nothing to run against. Where the product automates the process, pressing on is the *Chaos Trap*. Where the buyer writes its own workflow inside the product, an unsettled workflow is no trap. See Step 3. |
-| **Partly settled** | A procedure is written down, units have diverged, and nobody owns the variance. | A written procedure people describe as out of date. | **Continue, on a condition.** The [Enforcement Ledger](./enforcement-ledger.md)'s Map stage reconstructs the workflow before its Test stage runs. |
+| **Partly settled** | A procedure is written down, units have diverged, and nobody owns the variance. | A written procedure people describe as out of date. | **Continue, on a condition.** The [Implementation Ledger](./implementation-ledger.md)'s Map stage reconstructs the workflow before its Test stage runs. |
 | **Settled** | Written, followed, and the exceptions carry volumes. | The current procedure, plus volumes for the exception paths. | **Continue.** |
 
 **Partly settled is the reading that gets misread.** A buyer there can produce a document on request, which reads as settled to anyone who does not check whether it matches practice. The failure surfaces during implementation as unmapped exception paths, the most common source of scope that grows after signature. When in doubt, read the workflow as less settled.
@@ -114,7 +114,7 @@ Read each cost as in the way or not, backed by a count. Take each reading twice:
 
 **Count:** the decision roles that can say no, plus one for each formal body the buyer's rules require at this deal's size, such as a procurement process, a security review or a board. A role counts when its objection stops the purchase. Attendance does not make one.
 
-**Record the spend thresholds.** For each formal body, note the contract value above which the buyer's rules require it. A price taken under a threshold removes that approver, which is the one exception in claim 8. The role's concern returns at renewal, so record it as an open row in the [Bargaining Ledger](./bargaining-ledger.md)'s decision-role map.
+**Record the spend thresholds.** For each formal body, note the contract value above which the buyer's rules require it. A price taken under a threshold removes that approver, which is the one exception in claim 8. The role's concern returns at renewal, so record it as an open row in the [Consensus Ledger](./consensus-ledger.md)'s decision-role map.
 
 ### Implementation
 
@@ -130,7 +130,7 @@ Read each cost as in the way or not, backed by a count. Take each reading twice:
 | In the way | Not in the way | The buyer has not priced a cost it will meet. Say so before signature. Work skipped now moves to Time2 and grows (claim 9). |
 | The two agree | | Continue. |
 
-**The cost in the way** is what this step returns. Where two are in the way, the instrument returns both, and nothing here ranks them ([open question 67](../theory/01-foundation/07-open-questions.md)). Date every reading and say what had been verified when it was taken. Until fit is verified on the buyer's own workflow, the consensus and implementation counts are lower bounds. Keep every old reading, because a reading written after the outcome tests nothing.
+**The cost in the way** is what this step returns. Where two are in the way, the instrument returns both, and nothing here ranks them ([Question D](../theory/01-foundation/05-open-questions.md)). Date every reading and say what had been verified when it was taken. Until fit is verified on the buyer's own workflow, the consensus and implementation counts are lower bounds. Keep every old reading, because a reading written after the outcome tests nothing.
 
 ---
 
@@ -154,12 +154,12 @@ Read each cost as in the way or not, backed by a count. Take each reading twice:
 |---|---|
 | Step 1: the buyer pays nothing for the problem | Stop spending on the deal. No cost reading applies. |
 | Step 1: the buyer pays for the problem and has put nothing into this purchase | Ask the buyer to invest first, with a workflow map or a data sample, before the seller spends more. |
-| Step 1: no mandate | Run the previous-attempts check in the [Enforcement Ledger](./enforcement-ledger.md)'s Map stage before any other investment. |
+| Step 1: no mandate | Run the previous-attempts check in the [Implementation Ledger](./implementation-ledger.md)'s Map stage before any other investment. |
 | Step 2: the workflow is not settled | Teach, or sell a workshop that defines it. |
 | Step 4: the buyer expects a cost that discovery does not find | Show it first, with evidence the buyer can check. |
 | Step 5: nothing repays the seller's work, or the buyer lacks the people | Move work to the party that does it more cheaply, restructure so the deal renews, or decline. |
 | The specification is fixed from outside, by a mandate or a rigid request for proposal | Compete on unit economics, service levels and delivery credibility. Discovery has nothing left to win. |
-| The buyer asked for a pilot or proof of concept | Read the purchase as built-in, whatever Step 3 returned. A buyer requesting a pilot is reporting that it expects an implementation cost it cannot check alone. Pilots run under the Enforcement Ledger's Test stage. |
+| The buyer asked for a pilot or proof of concept | Read the purchase as built-in, whatever Step 3 returned. A buyer requesting a pilot is reporting that it expects an implementation cost it cannot check alone. Pilots run under the Implementation Ledger's Test stage. |
 
 **Then the motion, by the cost in the way.**
 
@@ -167,8 +167,8 @@ Read each cost as in the way or not, backed by a count. Take each reading twice:
 |---|---|---|
 | None | None | Standard terms, published pricing and a trial. |
 | Search | **Search-led** | Category definition, teaching, reference architectures and channel work, run from the [Market Reading](./00-market-reading.md)'s search ledger. |
-| Consensus | **Consensus-led** | The [Bargaining Ledger](./bargaining-ledger.md): each decision role's concern collected one to one, an arrangement each role accepts, and a sponsor inside the buyer who holds the decision together. Do not substitute the Enforcement Ledger because it is the more familiar one. |
-| Implementation | **Implementation-led** | The [Enforcement Ledger](./enforcement-ledger.md)'s Map, Test and Stage, then the [Adoption Review](./adoption-review.md). The Bargaining Ledger runs beside it. |
+| Consensus | **Consensus-led** | The [Consensus Ledger](./consensus-ledger.md): each decision role's concern collected one to one, an arrangement each role accepts, and a sponsor inside the buyer who holds the decision together. Do not substitute the Implementation Ledger because it is the more familiar one. |
+| Implementation | **Implementation-led** | The [Implementation Ledger](./implementation-ledger.md)'s Map, Test and Stage, then the [Adoption Review](./adoption-review.md). The Consensus Ledger runs beside it. |
 | Two at once | Both, run together | Do not pick one and call it the motion. |
 
 **And the contract, by the kind of purchase.**
@@ -176,7 +176,7 @@ Read each cost as in the way or not, backed by a count. Take each reading twice:
 | Purchase | What to settle |
 |---|---|
 | Plug-in | Standard terms. No workshop, no joint plan and no relationship apparatus. |
-| Built-in | Before either side builds, settle who carries which risk, in stages, with a point at each stage where either side can stop at a known price. Agree a standing review for what nobody can foresee, with what each side can invoke from it: a re-scoping, a change process, a right to stop. A review with nothing to invoke is a meeting. The Enforcement Ledger's Stage builds the plan (claim 12). |
+| Built-in | Before either side builds, settle who carries which risk, in stages, with a point at each stage where either side can stop at a known price. Agree a standing review for what nobody can foresee, with what each side can invoke from it: a re-scoping, a change process, a right to stop. A review with nothing to invoke is a meeting. The Implementation Ledger's Stage builds the plan (claim 12). |
 
 ---
 
@@ -219,5 +219,5 @@ Re-count whenever the deal moves to a new instrument or stage, and keep the old 
 
 - **Theory:** [Constitution](../theory/01-foundation/00-tcg-constitution.md), claims 6 to 9 and claim 12, and [01-motions.md](../theory/01-foundation/01-motions.md) for the motions.
 - **The market:** [The Market Reading](./00-market-reading.md), read before this one.
-- **Where the routing sends a deal:** the [Bargaining Ledger](./bargaining-ledger.md), the [Enforcement Ledger](./enforcement-ledger.md) and the [Adoption Review](./adoption-review.md).
+- **Where the routing sends a deal:** the [Consensus Ledger](./consensus-ledger.md), the [Implementation Ledger](./implementation-ledger.md) and the [Adoption Review](./adoption-review.md).
 - **Misfit and trial:** [process-misfit.md](../theory/02-research/process-misfit.md), and [implementation-science.md](../theory/02-research/implementation-science.md) for the constructs Steps 2 and 3 read.

@@ -9,7 +9,7 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 # The Simplified Acquisition Threshold Test
 
 > [!NOTE]
-> **This is a registered test, kept as it was written on 2026-11-09 under Constitution 6.4.** It tested the rule that one cost past its limit keeps a buyer out whatever else is easy, which the file calls the gate. Constitution 7.0 retired that rule the next day. Sections 1 to 6 keep the wording of the test as registered, so they use terms 7.0 no longer does, and section 7 says what the result means now. Two things the text cites are in git history: the research review (`git show b449f40:theory/02-research/research-review-2026-11-09.md`) and section 6 of the math file (`git show 0e13ebf:theory/01-foundation/02-mathematical-models.md`).
+> **This is a registered test, kept as it was written on 2026-11-09.** It originally tested an earlier non-compensatory rule ("the gate") that Constitution 7.0 retired. Sections 1 to 6 preserve the registered wording, and section 7 states what the result means under Constitution 7.0.
 
 **What it tests.** Axiom I says the costs are non-compensatory: ease on one cost never buys back another past its threshold, because each payer's capacity is specific to it. This file runs the first test of that claim on public data. It uses the rise of the US simplified acquisition threshold, the *SAT*, from \$100,000 to \$150,000, effective 1 October 2010. Above the SAT a federal purchase goes through full procedures, more steps and approvals for the contracting office, which in TCG's terms is consensus demand on that office.
 
@@ -25,7 +25,7 @@ The research review of 2026-11-09, in its section 4, proposed splitting the thre
 
 ## 2. Design
 
-**Data.** Contract award counts from the USAspending API (`/api/v2/search/spending_by_award_count/`), award types A to D, dated by the award's signing date. The amount is the award's total obligation as the API reports it today, which includes later modifications. Counts are taken in \$5,000 bins from \$50,000 to \$250,000 for fiscal years 2008 to 2013. Fiscal 2008 to 2010 sit under the \$100,000 threshold and fiscal 2011 to 2013 under \$150,000. The script is [`models/sat_bunching.py`](../../models/sat_bunching.py), and the counts it pulled are saved beside it.
+**Data.** Contract award counts from the USAspending API (`/api/v2/search/spending_by_award_count/`), award types A to D, dated by the award's signing date. The amount is the award's total obligation as the API reports it today, which includes later modifications. Counts are taken in \$5,000 bins from \$50,000 to \$250,000 for fiscal years 2008 to 2013. Fiscal 2008 to 2010 sit under the \$100,000 threshold and fiscal 2011 to 2013 under \$150,000. The script is [`models/sat_bunching.py`](../../empirical/sat_bunching.py), and the counts it pulled are saved beside it.
 
 **Groups.** Purchase vehicle: open market, purchase orders and definitive contracts (types B and D), against orders under a vehicle, delivery orders and BPA calls (types C and A). A purchase order above the SAT becomes a definitive contract, so the two open-market types are pooled. Cost kind, from the product and service code: products against services, research and development left out.
 
@@ -87,11 +87,11 @@ Added on 2026-11-10. Nothing above was changed except two links to files that ha
 - **The rule this test was built for is gone.** Constitution 7.0 says a cost can stop a deal and that a large enough gain can offset it. The registered equality prediction failed, so the test gave the retired rule no support. It did not refute it either, for the reason section 5 gives.
 - **An approval threshold deters purchases.** On the open market, bunching under the threshold is large, and some purchases the old threshold had kept from happening appeared once it rose. That backs claim 8's exception, that a price taken under a spend threshold removes an approver.
 - **A contract vehicle responds less.** Orders under a vehicle bunched less, and on the pooled figures showed almost no purchases kept out. Orders for services are the exception: against the lower reference band they show +0.07, where open-market services show +0.12. The threshold adds less procedure to such an order, so the finding describes a pre-approved contract carrying part of the cost, as claim 4 has it. It is a description and not a test.
-- **Item 68 in [06-calibration.md](../01-foundation/06-calibration.md) carries the prediction forward.** The test in section 6 would now read how much of the deterrence follows the contracting office's workload.
+- **P11 in [04-predictions-and-tests.md](../01-foundation/04-predictions-and-tests.md) carries the prediction forward.** The test in section 6 would now read how much of the deterrence follows the contracting office's workload.
 
 ## Related
 
 - [buying-center-dynamics.md](./buying-center-dynamics.md), for Carril's study of the same threshold.
 - [information-environment.md](./information-environment.md), for the floor a pre-approved contract lowers.
-- [`models/README.md`](../../models/README.md), for how to run the script.
+- [`models/README.md`](../../empirical/README.md), for how to run the script.
 

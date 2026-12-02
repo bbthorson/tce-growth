@@ -35,4 +35,4 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 - **Claim 1.** A seller that adds outbound email where the market is already too loud to hear it has copied a motion. A search-led seller is the most exposed, because the channel is its instrument.
 - **Friction Allocation Principles.** Principle 1, that tools cannot remove the cost, is the test for whether a channel will collapse. The remedies from Ostrom and from mechanism design, such as a stake the sender loses or a reputation that lapses unless renewed, are open to whoever owns a channel and not to one seller in it.
 
-**Quotes and statistics.** Citable passages from this source are collected in [source-quotes.md](../../publishing/02-tools/source-quotes.md). Its numbers are recorded, with provenance, in the [citation audit](./audits/citation-provenance-audit.md).
+**Quotes and statistics.** Citable passages from this source are collected in [source-quotes.md](./source-quotes.md). Its numbers are recorded, with provenance, in the [citation audit](./audits/citation-provenance-audit.md).

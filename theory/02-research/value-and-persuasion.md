@@ -94,7 +94,7 @@ Changing the offer changes value. Scope, bundling and committed services alter w
 
 Payne, Bettman and Schkade argue that preferences for unfamiliar, complex options are constructed during evaluation. If that holds for the purchases TCG cares about, what a change can be worth has no stable referent before the sale. A seller who reframes the buyer's problem then changes the estimate and, through adoption effort, the value.
 
-TCG has two partial replies. If experience reveals preferences the buyer already held, the gap between promise and delivery measures exactly those. And the adoption channel is an investment the buyer makes, which TCG can count. Neither settles it, because no study here measures anchoring or framing on what an enterprise buyer captured. The evidence covers stated estimates, prices and choices. The objection is item 32 in [06-calibration.md](../01-foundation/06-calibration.md).
+TCG has two partial replies. If experience reveals preferences the buyer already held, the gap between promise and delivery measures exactly those. And the adoption channel is an investment the buyer makes, which TCG can count. Neither settles it, because no study here measures anchoring or framing on what an enterprise buyer captured. The evidence covers stated estimates, prices and choices. The objection is P2 in [04-predictions-and-tests.md](../01-foundation/04-predictions-and-tests.md).
 
 ## 8. Where value selling diverges
 

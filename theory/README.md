@@ -6,7 +6,7 @@ status: active
 
 # Theory
 
-**Function:** develop and pressure-test the TCG framework. This is where the ideas live before they get operationalized in [`practice/`](../practice/) or published in [`publishing/`](../publishing/).
+**Function:** develop and pressure-test the TCG framework. This is where the ideas live before they get operationalized in [`practice/`](../practice/).
 
 ## What's in here
 
@@ -18,8 +18,8 @@ The canonical TCG framework. Start here if you're new to TCG.
 - [01-motions.md](./01-foundation/01-motions.md) — A motion named for the cost it carries, how to read which one a market needs, the relay model, and the map onto incumbent vocabulary.
 - [02-mathematical-models.md](./01-foundation/02-mathematical-models.md) — The one piece of accounting the Constitution relies on: price is a transfer.
 - [03-glossary-and-notation.md](./01-foundation/03-glossary-and-notation.md) — Look up any term, and find where it is defined.
-- [06-calibration.md](./01-foundation/06-calibration.md) — What only evidence can settle: the objections to the claims, and what a seller would have to record to test them.
-- [07-open-questions.md](./01-foundation/07-open-questions.md) — Where the claims are under-developed, and what would settle each.
+- [04-predictions-and-tests.md](./01-foundation/04-predictions-and-tests.md) — What only evidence can settle: the objections to the claims, and what a seller would have to record to test them.
+- [05-open-questions.md](./01-foundation/05-open-questions.md) — Where the claims are under-developed, and what would settle each.
 
 ### [02-research/](./02-research/)
 

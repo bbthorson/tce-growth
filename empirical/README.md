@@ -1,6 +1,6 @@
-# Models
+# Empirical Tests
 
-One test on public data lives here. The model code that mirrored the framework's equations retired with the math in the 2026-11 trim, and is in git history.
+Public-data empirical tests of the framework's claims live here.
 
 | File | What it is |
 |---|---|
@@ -10,7 +10,7 @@ One test on public data lives here. The model code that mirrored the framework's
 Run it from the repository root:
 
 ```bash
-python3 models/sat_bunching.py
+python3 empirical/sat_bunching.py
 ```
 
-The output should match the table in section 4 of the test file. The script is not one of the three checks, because it reads data and not the documents.
+The output should match the table in section 4 of the test file. The script is not one of the three repo checks, because it reads data and not the documents.

@@ -14,7 +14,7 @@ version: 2.1
 
 **The term index is an index, not a source of truth.** Every entry carries a one-line identifier and a link to where the concept is defined. The identifier exists so you can confirm you found the right entry, not so you can skip reading the source. If an entry and its linked source disagree, **the source wins** and the entry is a bug. Report it or fix it.
 
-The term index matches Constitution 7.0.
+The term index matches Constitution 7.1.
 
 ---
 
@@ -78,8 +78,8 @@ A *market* is the buyers who call a problem by one name, and a *deal* is one buy
 | **Price as a transfer** | What leaves the buyer arrives at the seller, so a discount changes the split and leaves the work of buying the same size. | [Constitution, claim 8](./00-tcg-constitution.md), [02-mathematical-models.md](./02-mathematical-models.md) sections 1.1 to 1.4 |
 | **Spend threshold** | The contract value above which the buyer's rules add an approver. The one case where price changes a cost. | [Constitution, claim 8](./00-tcg-constitution.md) |
 | **Commitment** | Something a seller would not offer if it expected to fail, such as capped overages or a guarantee tied to the buyer's environment. | [Constitution, claim 8](./00-tcg-constitution.md) |
-| **Discovery** | The seller learning the buyer's environment before either side builds. | [Enforcement Ledger, Map](../../practice/enforcement-ledger.md) |
-| **Pre-mortem** | Walking the buyer through how the project would fail before anyone signs. | [Enforcement Ledger, Test](../../practice/enforcement-ledger.md) |
+| **Discovery** | The seller learning the buyer's environment before either side builds. | [Implementation Ledger, Map](../../practice/implementation-ledger.md) |
+| **Pre-mortem** | Walking the buyer through how the project would fail before anyone signs. | [Implementation Ledger, Test](../../practice/implementation-ledger.md) |
 | **Real option** | The value of being able to defer a decision that cannot be undone. | [fear-of-failure.md](../02-research/fear-of-failure.md), section 3 |
 
 ### Time2 terms
@@ -88,7 +88,7 @@ A *market* is the buyers who call a problem by one name, and a *deal* is one buy
 |---|---|---|
 | **Hold-up** | One side squeezing the other once it cannot leave. | [Constitution, claim 11](./00-tcg-constitution.md), [transaction-cost-economics.md](../02-research/transaction-cost-economics.md) |
 | **Earned lock-in, and lock-in by control** | A buyer stays because of what the two sides built, or because it cannot take its data or leave its terms. | [Constitution, claim 11](./00-tcg-constitution.md) |
-| **Staged plan** | Who carries which risk, in stages, with a point at each where either side can stop at a known price. Agreed before either side builds. | [Constitution, claim 12](./00-tcg-constitution.md), [Enforcement Ledger, Stage](../../practice/enforcement-ledger.md) |
+| **Staged plan** | Who carries which risk, in stages, with a point at each where either side can stop at a known price. Agreed before either side builds. | [Constitution, claim 12](./00-tcg-constitution.md), [Implementation Ledger, Stage](../../practice/implementation-ledger.md) |
 | **Standing review** | A review agreed before signature for what nobody can foresee, held before the renewal reads it. | [Constitution, claims 10 and 12](./00-tcg-constitution.md), [Sustaining Adoption Review](../../practice/adoption-review.md) |
 | **Account management** | The seller carrying a buyer's cost after signature. | [Constitution, claim 10](./00-tcg-constitution.md) |
 | **Residual control rights** | The agreed authority to decide where the contract is silent. | [incomplete-contracts.md](../02-research/incomplete-contracts.md) |
@@ -98,9 +98,9 @@ A *market* is the buyers who call a problem by one name, and a *deal* is one buy
 
 | Term | Identifier | Canonical source |
 |---|---|---|
-| **Contextual Blueprint** | The discovery artifact: what the seller learned of the buyer's environment, in writing. | [Enforcement Ledger, Map](../../practice/enforcement-ledger.md) |
-| **Red Team** | The pre-mortem workshop. | [Enforcement Ledger, Test](../../practice/enforcement-ledger.md) |
-| **Mutual Implementation Plan (MIP)** | The staged plan both sides agree before either builds. | [Enforcement Ledger, Stage](../../practice/enforcement-ledger.md) |
+| **Contextual Blueprint** | The discovery artifact: what the seller learned of the buyer's environment, in writing. | [Implementation Ledger, Map](../../practice/implementation-ledger.md) |
+| **Red Team** | The pre-mortem workshop. | [Implementation Ledger, Test](../../practice/implementation-ledger.md) |
+| **Mutual Implementation Plan (MIP)** | The staged plan both sides agree before either builds. | [Implementation Ledger, Stage](../../practice/implementation-ledger.md) |
 | **Sustaining Adoption Review** | The handoff, the standing review and renewal, after signature. | [Sustaining Adoption Review](../../practice/adoption-review.md) |
 | **Vested Commission** | Pay that waits on what happens after signature. The term is the research file's. Claim 5 says when such pay applies and does not use the name. | [game-theory-and-nrr.md](../02-research/game-theory-and-nrr.md), [Constitution, claim 5](./00-tcg-constitution.md) |
 
@@ -112,65 +112,18 @@ A *market* is the buyers who call a problem by one name, and a *deal* is one buy
 | **RE-AIM** | Five-dimension framework for measuring success after the sale. | [implementation-science.md](../02-research/implementation-science.md) |
 | **NRR** | Net Revenue Retention. The lagging indicator of the four upstream RE-AIM dimensions. | [implementation-science.md](../02-research/implementation-science.md) |
 
-### Retired terms
-
-Kept so older analyses stay readable. Do not use these in new writing.
-
-<!-- vale TCG.RetiredTerms = NO -->
-**Retired in Constitution 7.0**
-
-| Retired term | Use instead |
-|---|---|
-| Time 0 for the deal, time 1 for the relationship | Time1 and Time2. Time0 is the market |
-| Position, zone, self-serve threshold, participation threshold, default edges | Nothing. A cost is in the way or it is not, read from the workflow and the organization (claim 2) |
-| The gate | The three plug-in tests in claim 6. The rule that one cost keeps a buyer out whatever else is true has no replacement, because value trades against cost. The premise keeps one wall, a rule that forbids a purchase outright |
-| Where the sale starts, the tightest cost | The cost in the way |
-| Specific exposure, read as none or specific | Plug-in or built-in |
-| Toaster and bridge | Plug-in and built-in |
-| Realizable, recognized and realized value | Value, set outside the sale |
-| Recognized cost, category prior, Unshown | What the buyer expects, and showing a cost with evidence the buyer can check |
-| The two conditions, as the Constitution's content | Price as a transfer (claim 8). The equations are in 02-mathematical-models.md sections 1.1 to 1.4 |
-| Three levers | Claim 8: a discount, against a commitment the seller would not make if it expected to fail |
-| Governance form, frequency | Standard terms for a plug-in purchase, and a staged plan with a standing review for a built-in one (claim 12) |
-| Stakes corollary | Claim 5, on pay |
-| Hold-up wedge, bond condition, drift rates, Decay Clock, Reputation Depreciation | Nothing in the Constitution. Claims 10 to 12 state what they defended |
-| Dahlman's names as the canonical names | Search, consensus and implementation. Dahlman is cited as their origin |
-
-**Retired earlier.** Some replacements in this table were themselves retired in 7.0. Follow them into the table above.
-
-| Retired term | Use instead |
-|---|---|
-| Law of Asset Specificity (Axiom II until 4.0) | Axiom III, Law of Future Cost. Axiom II is now the Law of Transaction Investment |
-| Law of Uncertainty Inflation (Axiom III until 4.0) | Axiom III, Law of Future Cost |
-| Market level, workflow level, deal level | The three times |
-| Seat, seat map, seat ledger | Decision role, decision-role map, decision-role ledger |
-| Coase's names: search, bargaining, enforcement | Search, consensus and implementation |
-| Structural deal | A built-in purchase, or a deal outside Turnkey, by meaning |
-| Turnkey deal, as a level below 15 | Turnkey, a market condition |
-| Level, magnitude, the 0 to 30 sum | Nothing |
-| Direction, shares, dominant component, dominance threshold, Composed | The cost in the way. Two are run together |
-| The cost that binds, the cost nearest its own threshold | The cost in the way |
-| Boundary Condition | The three plug-in tests in claim 6 |
-| Amplification, the per-component multiplier | Nothing |
-| The Surplus equation | Price as a transfer |
-| Under-frictioned | Unallocated |
-| Mis-composed | Imitation |
-<!-- vale TCG.RetiredTerms = YES -->
-
 ---
 
 ## Notation
 
-Constitution 7.0 holds no equation. The only symbols left in the theory are the ones in [02-mathematical-models.md](./02-mathematical-models.md) sections 1.1 to 1.4, which defines each where it uses it. No instrument in `practice/` uses a symbol.
-
-The notation index and the symbol disambiguation that stood here described the retired math. Both are in git history: `git show 0e13ebf:theory/01-foundation/03-glossary-and-notation.md`.
+Constitution 7.1 holds no equation. The only symbols left in the theory are the ones in [02-mathematical-models.md](./02-mathematical-models.md) sections 1.1 to 1.4, which defines each where it uses it. No instrument in `practice/` uses a symbol.
 
 ---
 
 ## Maintaining this file
 
 - **New concept that two or more directories reference:** add a row to the term index, pointing at its canonical home. Do not define it here. A term used in one file belongs in that file and not here.
-- **A term is renamed or retired:** move the row to the retired table, and add the old name to the retired-terms lint rule, so the rename cannot drift back.
+- **A term is renamed or retired:** remove or update the row, and add the old name to `tools/linting/styles/TCG/RetiredTerms.yml`, so the old name cannot drift back.
 - **An entry disagrees with its source:** the source wins. Fix the entry.
 - **New symbol:** do not add one. The Constitution holds no equation.
 

@@ -4,10 +4,10 @@ Pulls federal contract award counts around the SAT from the USAspending API,
 then computes M1 (bunching at a threshold, net of round-number heaping) and M2
 (the extensive margin) for each group the test file names.
 
-    python3 models/sat_bunching.py --pull     # fetch counts, write the cache
-    python3 models/sat_bunching.py            # analyze the cached counts
+    python3 empirical/sat_bunching.py --pull     # fetch counts, write the cache
+    python3 empirical/sat_bunching.py            # analyze the cached counts
 
-Standard library only. The cache is models/data/sat_counts.json.
+Standard library only. The cache is empirical/data/sat_counts.json.
 """
 
 import argparse

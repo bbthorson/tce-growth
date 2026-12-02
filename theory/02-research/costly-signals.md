@@ -23,7 +23,7 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 - **Adverse selection (before signing).** The buyer cannot distinguish a capable vendor from an incapable one, so they discount price toward the average. This is the failure costly signals solve.
 - **Moral hazard (after signing).** Effort becomes unobservable once work begins, on both sides. The seller can under-resource delivery; the buyer can under-resource adoption. This is the failure governance solves, not signals.
 
-Agency friction also runs along two vectors at once, and TCG treats them differently. The **inter-organizational vector** is the gap between buyer and seller. The **intra-organizational vector** runs inside the buying committee, between an executive sponsor and the departments evaluating on their own scorecards. Costly signals reduce the first. They do nothing for the second, which is why the [Bargaining Ledger](../../practice/bargaining-ledger.md) maps each decision role's reservation rather than simply proving vendor capability.
+Agency friction also runs along two vectors at once, and TCG treats them differently. The **inter-organizational vector** is the gap between buyer and seller. The **intra-organizational vector** runs inside the buying committee, between an executive sponsor and the departments evaluating on their own scorecards. Costly signals reduce the first. They do nothing for the second, which is why the [Consensus Ledger](../../practice/consensus-ledger.md) maps each decision role's reservation rather than simply proving vendor capability.
 
 **Key claims:**
 - Information asymmetry without signals collapses markets to average (lemons) quality.
@@ -39,7 +39,7 @@ Agency friction also runs along two vectors at once, and TCG treats them differe
 - **Claim 3.** Direct basis. Akerlof is why buyers who cannot tell good sellers from bad assume the worst and many buy from no one. Spence is why a signal informs only when it costs a weak seller more than a strong one. Crawford and Sobel give the end state when a message costs nothing to send: where interests diverge, receivers have no reason to credit any of them, which [channel-collapse.md](./channel-collapse.md) shows at the level of a channel.
 - **Claim 8.** A commitment the seller would not make if it expected to fail is a Spence signal. The extension below ranks such signals and names two limits on a guarantee.
 - **Claim 7.** A signal lowers doubt between the two firms. It does nothing for disagreement inside the buyer, which is why a seller its buyer believes can still stall in an organization that has not agreed.
-- **Claim 12.** Once signing ends the screening problem, effort neither side can observe becomes the problem. The staged plan in the [Enforcement Ledger](../../practice/enforcement-ledger.md) governs it.
+- **Claim 12.** Once signing ends the screening problem, effort neither side can observe becomes the problem. The staged plan in the [Implementation Ledger](../../practice/implementation-ledger.md) governs it.
 - **Friction Allocation Principles.** The first three derive from the single crossing property, and the fourth from the theory of certification intermediaries. The section below says why there are four.
 
 ## Why four principles
@@ -55,7 +55,7 @@ Each Friction Allocation Principle answers a different question a receiver needs
 
 The first three are conditions on the sender's cost. The fourth is a condition on the institution that carries the signal across time and buyers. Each is necessary: a signal that is too cheap, paid for by the wrong party or vouched for by someone with nothing to lose is cheap talk, which informs only as far as the two sides' interests already agree. The third also fails the other way, and evidence far costlier than the claim needs is waste, which is what claim 6 says of heavy proof laid over a plug-in purchase. The framework claims necessity only. Whether the four suffice is untested, and the trust-proxy extension below is the standing candidate for a fifth.
 
-**Quotes and statistics.** Citable passages from this source are collected in [source-quotes.md](../../publishing/02-tools/source-quotes.md). Its numbers are recorded, with provenance, in the [citation audit](./audits/citation-provenance-audit.md).
+**Quotes and statistics.** Citable passages from this source are collected in [source-quotes.md](./source-quotes.md). Its numbers are recorded, with provenance, in the [citation audit](./audits/citation-provenance-audit.md).
 
 ---
 

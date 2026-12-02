@@ -28,7 +28,7 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 - Grossman, S.J. & Stiglitz, J.E. (1980). "On the Impossibility of Informationally Efficient Markets." *American Economic Review*, 70(3), 393-408.
 - Black, F. (1986). "Noise." *Journal of Finance*, 41(3), 528-543.
 - Shahidi, P., Rusak, G., Manning, B.S., Fradkin, A. & Horton, J.J. (2025). "The Coasean Singularity? Demand, Supply, and Market Design with AI Agents." NBER Working Paper 34468.
-- Salop, S.C. & Scheffman, D.T. (1983). "Raising Rivals' Costs." *American Economic Review*, 73(2), 267–271. Cited in open question 48. (not yet read here)
+- Salop, S.C. & Scheffman, D.T. (1983). "Raising Rivals' Costs." *American Economic Review*, 73(2), 267–271. Cited in Question E. (not yet read here)
 - Johnson, G., Shriver, S. & Goldberg, S. (2023). *Management Science*. (abstract)
 - Scheibehenne, B., Greifeneder, R. & Todd, P.M. (2010). *Journal of Consumer Research*. (abstract)
 - Honka, E. (2014). *RAND Journal of Economics*. (abstract)
@@ -95,7 +95,7 @@ Grossman and Stiglitz, and Black, add a point about why environmental noise pers
 - **Incumbents sit below the search cost floor.** A seller the buyer already knows, or one the category's reputation favors, does not pay the entrant's inherited cost. The same cost floor binds different sellers differently.
 - **The cost floor is endogenous.** Sellers' choices of channel and category help set it. Cheap seller effort raises it through congestion, and measures built to lower it can inflate. A seller chooses its cost floor partly when it chooses where to sell.
 - **Weak support for two cases.** The consensus floor is mostly institutional, not informational, and doubt about fit before the sale is not a cost floor. The strongest cases are search, and implementation after the sale.
-- **AI buying agents may break the link between entry and the search cost floor.** Shahidi and coauthors describe agents that search, negotiate and transact for principals, lowering search, communication and contracting costs while adding congestion and obfuscation of prices. If agents screen vendors, more entrants need not mean more buyer effort. Turnkey would then erode through signals that all sound alike and not through the buyer's search effort. This is item 35 in [06-calibration.md](../01-foundation/06-calibration.md).
+- **AI buying agents may break the link between entry and the search cost floor.** Shahidi and coauthors describe agents that search, negotiate and transact for principals, lowering search, communication and contracting costs while adding congestion and obfuscation of prices. If agents screen vendors, more entrants need not mean more buyer effort. Turnkey would then erode through signals that all sound alike and not through the buyer's search effort. This is P10 in [04-predictions-and-tests.md](../01-foundation/04-predictions-and-tests.md).
 - **More sellers do not reliably raise a buyer's burden.** Choice overload averages near zero across studies (Scheibehenne, Greifeneder and Todd). High search cost protects incumbents (Honka). A comparison site lowered prices and did not raise participation (Brown and Goolsbee). Claim 3's line that entry raises every buyer's search cost holds where entrants' claims sound alike and no intermediary sorts them.
 - **After a rule, vendors concentrate.** After the European privacy regulation took effect, websites dropped part of their technology vendors and concentration among the vendors rose (Johnson, Shriver and Goldberg). That is consistent with claim 4's second test and does not run it, because the test reads sellers that had paid beforehand.
 
@@ -104,7 +104,7 @@ Grossman and Stiglitz, and Black, add a point about why environmental noise pers
 - **Claim 4.** The whole file. Section 5 places the floor inside transaction cost economics, and section 6 holds the limits.
 - **Claim 3.** Section 1 is why a market that is cheap to enter fills with claims that all sound alike, and why a new seller inherits its category's record. Section 4 is why a middleman can afford expertise only across many deals, and why a certifier's own incentive is to reveal little.
 - **Claim 8.** Section 3 is why a guarantee on an outcome nobody can attribute is costly, whatever proof the seller adds. Whether anyone can attribute an outcome is the third part of claim 4's floor.
-- **Open question 34.** A floor and a belief show the same sign. This file describes the floor and offers no test that tells the two apart.
+- **Question C.** A floor and a belief show the same sign. This file describes the floor and offers no test that tells the two apart.
 
 ## Related
 

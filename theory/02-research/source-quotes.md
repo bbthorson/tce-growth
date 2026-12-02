@@ -1,12 +1,18 @@
+---
+title: "Source Quotes"
+layer: theory
+status: active
+---
+
 # Source Quotes
 
-Citable passages, collected from the research files so the theory directory carries argument and this one carries material for writing. Three kinds sit here. A quoted line that names its author is that author's words and is cited as such. Any other quoted line is this framework's own earlier wording, kept for the phrasing: present it as ours, and never attribute it to the authors of the file it sits under. Unquoted lines are this framework's compression of a source and are presented as ours. Statistics are not here. Every number lives in the [citation provenance audit](../../theory/02-research/audits/citation-provenance-audit.md), with its verification status, and nothing should be quoted from memory.
+Citable passages collected from the research files. Three kinds sit here. A quoted line that names its author is that author's words and is cited as such. Any other quoted line is this framework's own earlier wording, kept for the phrasing: present it as ours, and never attribute it to the authors of the file it sits under. Unquoted lines are this framework's compression of a source and are presented as ours. Statistics are not here. Every number lives in the [citation provenance audit](./audits/citation-provenance-audit.md), with its verification status, and nothing should be quoted from memory.
 
 ---
 
 ## Transaction cost economics
 
-*From [transaction-cost-economics.md](../../theory/02-research/transaction-cost-economics.md).*
+*From [transaction-cost-economics.md](./transaction-cost-economics.md).*
 
 - "Speed is risk" when governance structures are immature.
 - "The Fundamental Transformation" shifts a market from "large numbers" competition to "small numbers" bilateral monopoly.
@@ -14,7 +20,7 @@ Citable passages, collected from the research files so the theory directory carr
 
 ## Quasi-rents and supplier exposure
 
-*From [transaction-cost-economics.md](../../theory/02-research/transaction-cost-economics.md), the section on hold-up.*
+*From [transaction-cost-economics.md](./transaction-cost-economics.md), the section on hold-up.*
 
 - The exposure follows the investment, not the invoice. Whoever sinks the specific work is the party who can be held up.
 - A quasi-rent measures redeployability, not effort. Ten weeks of work that transfers to the next deal is not exposure. One week that does not is.
@@ -23,7 +29,7 @@ Citable passages, collected from the research files so the theory directory carr
 
 ## Incomplete contracts
 
-*From [incomplete-contracts.md](../../theory/02-research/incomplete-contracts.md).*
+*From [incomplete-contracts.md](./incomplete-contracts.md).*
 
 - The contract cannot cover every state. The question is who decides in the states it misses.
 - A buyer who expects to be held up will under-invest in the integration that makes the product work, and then blame the product.
@@ -31,7 +37,7 @@ Citable passages, collected from the research files so the theory directory carr
 
 ## Process misfit
 
-*From [process-misfit.md](../../theory/02-research/process-misfit.md).*
+*From [process-misfit.md](./process-misfit.md).*
 
 - Misfit is not a property of the product or of the buyer. It is the distance between them, and distance takes two points to measure.
 - A demonstration can only fail on functionality and data. The four domains that kill implementations do not appear on a screen.
@@ -40,7 +46,7 @@ Citable passages, collected from the research files so the theory directory carr
 
 ## Buying center dynamics
 
-*From [buying-center-dynamics.md](../../theory/02-research/buying-center-dynamics.md).*
+*From [buying-center-dynamics.md](./buying-center-dynamics.md).*
 
 - The proposal is evaluated once per stakeholder, against a different objective each time, and it must survive all of them.
 - A saboteur is usually not irrational. They are optimizing a scorecard the seller never read.
@@ -48,7 +54,7 @@ Citable passages, collected from the research files so the theory directory carr
 
 ## Costly signals
 
-*From [costly-signals.md](../../theory/02-research/costly-signals.md).*
+*From [costly-signals.md](./costly-signals.md).*
 
 - "The difficulty of the sales process is not a barrier to the product; it is the product itself."
 - "Trust is an economic asset that must be purchased with the currency of costly action."
@@ -56,7 +62,7 @@ Citable passages, collected from the research files so the theory directory carr
 
 ## Prospect theory
 
-*From [fear-of-failure.md](../../theory/02-research/fear-of-failure.md), section 2.*
+*From [fear-of-failure.md](./fear-of-failure.md), section 2.*
 
 - "The pain of losing $1,000 is significantly greater than the pleasure of gaining $1,000."
 - "The single largest competitor in complex B2B sales is not a rival firm, but 'No Decision,' the decision to maintain the status quo."
@@ -64,7 +70,7 @@ Citable passages, collected from the research files so the theory directory carr
 
 ## Fear of failure
 
-*From [fear-of-failure.md](../../theory/02-research/fear-of-failure.md).*
+*From [fear-of-failure.md](./fear-of-failure.md).*
 
 - "The primary barrier to revenue is not the competitor's feature set; it is the buyer's calculation of risk."
 - Pressing an indecisive buyer with urgency backfires. The share is in the provenance audit.
@@ -72,7 +78,7 @@ Citable passages, collected from the research files so the theory directory carr
 
 ## Real options
 
-*From [fear-of-failure.md](../../theory/02-research/fear-of-failure.md), section 3.*
+*From [fear-of-failure.md](./fear-of-failure.md), section 3.*
 
 - The status quo is not inertia. It is an option the buyer currently holds and the seller is asking them to give up.
 - A buyer who says "not yet" is often pricing the option to wait correctly. The counter is to shrink what has to be committed before the buyer knows.
@@ -80,7 +86,7 @@ Citable passages, collected from the research files so the theory directory carr
 
 ## Game theory and retention
 
-*From [game-theory-and-nrr.md](../../theory/02-research/game-theory-and-nrr.md).*
+*From [game-theory-and-nrr.md](./game-theory-and-nrr.md).*
 
 - "One might as well defect in all cases" (Axelrod, on the always-defect strategy when the future is negligible).
 - Technology buyers involved in renewal decisions "regret nearly every purchase they make" (Gartner, 2023). The share is in the provenance audit.
@@ -88,21 +94,21 @@ Citable passages, collected from the research files so the theory directory carr
 
 ## Channel collapse
 
-*From [channel-collapse.md](../../theory/02-research/channel-collapse.md).*
+*From [channel-collapse.md](./channel-collapse.md).*
 
 - "It is wholly a confusion of ideas to suppose that the economical use of fuel is equivalent to a diminished consumption. The very contrary is the truth." (Jevons, 1865)
 - A channel mismatch, using a crowded channel for a buyer with a different cost in the way, means the seller is fighting both the crowd and its own irrelevance.
 
 ## Implementation science
 
-*From [implementation-science.md](../../theory/02-research/implementation-science.md).*
+*From [implementation-science.md](./implementation-science.md).*
 
 - "Customer Resistance is reframed. It is no longer a barrier to the sale; it is **Implementation Data**."
 - "A highly effective drug that no one can afford (low Reach) or a complex exercise regimen that no hospital can staff (low Adoption) has a net public health impact of zero."
 
 ## Integration touchpoints
 
-*From [integration-touchpoints.md](../../theory/02-research/integration-touchpoints.md).*
+*From [integration-touchpoints.md](./integration-touchpoints.md).*
 
 - The standards question is downstream of the workflow question. Name the workflow, and the touchpoints follow.
 - Almost any workflow can be reached by some route. A failed integration sale usually had a light value proposition, not a blocked door.
@@ -111,7 +117,7 @@ Citable passages, collected from the research files so the theory directory carr
 
 ## The transaction cost record
 
-*From [tce-empirical-record.md](../../theory/02-research/tce-empirical-record.md).*
+*From [tce-empirical-record.md](./tce-empirical-record.md).*
 
 - Specificity predicts governance. Uncertainty mostly does not.
 - Governance designed around opportunism can produce the opportunism it assumes. Build the arrangement honest parties can say yes to.
@@ -119,7 +125,7 @@ Citable passages, collected from the research files so the theory directory carr
 
 ## Buyer cost neighbors
 
-*From [buyer-cost-neighbors.md](../../theory/02-research/buyer-cost-neighbors.md).*
+*From [buyer-cost-neighbors.md](./buyer-cost-neighbors.md).*
 
 - Most of TCG is synthesis. Four things look like its own: the question asked by kind of cost, the cost a buyer expects against the cost it would meet, Turnkey's erosion, and a seller's reach set by the cost it is built to carry.
 - The costs add, and a large enough gain or someone else doing the work can offset one.
@@ -127,7 +133,7 @@ Citable passages, collected from the research files so the theory directory carr
 
 ## Cost floors
 
-*From [information-environment.md](../../theory/02-research/information-environment.md).*
+*From [information-environment.md](./information-environment.md).*
 
 - Part of every cost is set by the market, not the deal. No seller lowers it within one deal at a return that deal repays.
 - A seller's message loses value every time another seller sends one.
@@ -137,7 +143,7 @@ Citable passages, collected from the research files so the theory directory carr
 
 ## Value and persuasion
 
-*From [value-and-persuasion.md](../../theory/02-research/value-and-persuasion.md).*
+*From [value-and-persuasion.md](./value-and-persuasion.md).*
 
 - The seller cannot make a given offer worth more to this buyer. It can help the buyer see what the offer is worth, honestly or not.
 - Evidence that narrows the buyer's range lowers the search cost. A claim that moves the estimate without narrowing the range is persuasion.

@@ -35,7 +35,7 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 
 ## Supports in TCG
 
-- **Claim 10.** RE-AIM is the value reading in the [Sustaining Adoption Review](../../practice/adoption-review.md). The review reads Reach, Adoption and Effectiveness directly, and reads implementation fidelity and maintenance as fit drift and stale evidence. Claim 10 expects failure to show first as stalled use and contraction and only later as an exit, so the review reads the dimensions in that order. The order is a hypothesis, recorded as open question 62.
+- **Claim 10.** RE-AIM is the value reading in the [Sustaining Adoption Review](../../practice/adoption-review.md). The review reads Reach, Adoption and Effectiveness directly, and reads implementation fidelity and maintenance as fit drift and stale evidence. Claim 10 expects failure to show first as stalled use and contraction and only later as an exit, so the review reads the dimensions in that order. The order is a hypothesis, recorded as Question I.
 - **Claim 7.** CFIR's inner setting and characteristics of individuals are what each decision role's objection is made of. Reading resistance as information is the framework's reason for inviting the organization's scrutiny before anyone signs.
 - **Claims 2 and 6.** CFIR's compatibility is how settled and how entangled the workflow is. Its trialability is claim 6's first test, whether the buyer can run the product on its real work.
 - The section below says where each construct is read in the instruments.
@@ -46,20 +46,20 @@ CFIR names why an implementation succeeds in one organization and fails in anoth
 
 | CFIR construct | Domain | Read in | As |
 |---|---|---|---|
-| Tension for Change | Inner Setting | [Enforcement Ledger](../../practice/enforcement-ledger.md), the deal record | The economic event, dated and sized in the buyer's own words |
-| Networks and Communications, Structural Characteristics | Inner Setting | [Bargaining Ledger](../../practice/bargaining-ledger.md), the rows and the private map's "Reached by" column | The decision roles each step and each of the buyer's rules brings, and which roles the seller reaches only through the champion |
-| Culture, Compatibility (with norms) | Inner Setting | Enforcement Ledger, Map | Rows marked "surfaces in use", filled by the [Sustaining Adoption Review](../../practice/adoption-review.md) |
-| Implementation Climate, Learning-Centeredness | Inner Setting | Enforcement Ledger, Map | Previous attempts, and why each failed |
-| Available Resources | Inner Setting | Enforcement Ledger, the resource rows, Map and Stage | The people and hours the buyer commits, the buyer investing first, and an owner on each side of every Stage row |
-| Self-Efficacy, Knowledge and Beliefs, Individual Identification | Characteristics of Individuals | Bargaining Ledger, the private decision-role map | Each occupant's reservation, stated one to one, and the term that answers it |
+| Tension for Change | Inner Setting | [Implementation Ledger](../../practice/implementation-ledger.md), the deal record | The economic event, dated and sized in the buyer's own words |
+| Networks and Communications, Structural Characteristics | Inner Setting | [Consensus Ledger](../../practice/consensus-ledger.md), the rows and the private map's "Reached by" column | The decision roles each step and each of the buyer's rules brings, and which roles the seller reaches only through the champion |
+| Culture, Compatibility (with norms) | Inner Setting | Implementation Ledger, Map | Rows marked "surfaces in use", filled by the [Sustaining Adoption Review](../../practice/adoption-review.md) |
+| Implementation Climate, Learning-Centeredness | Inner Setting | Implementation Ledger, Map | Previous attempts, and why each failed |
+| Available Resources | Inner Setting | Implementation Ledger, the resource rows, Map and Stage | The people and hours the buyer commits, the buyer investing first, and an owner on each side of every Stage row |
+| Self-Efficacy, Knowledge and Beliefs, Individual Identification | Characteristics of Individuals | Consensus Ledger, the private decision-role map | Each occupant's reservation, stated one to one, and the term that answers it |
 | Compatibility (with workflow) | Intervention Characteristics | [Deal Triage Calculator](../../practice/deal-triage-calculator.md), Steps 2 and 3 | How settled the workflow is, and the divergent steps counted when the product must fit a written workflow |
-| Trialability | Intervention Characteristics | Deal Triage Calculator, Step 3, the three plug-in tests | Whether the buyer can try the product on its own work and reverse the decision. Where it can, the purchase is plug-in, nothing specific is built, and the Enforcement Ledger does not run. |
-| Engaging | Process | Enforcement Ledger, Test | The skeptic, the person the integration lands on, judges every row |
-| Planning, Executing | Process | Enforcement Ledger, Stage | Gates, each with a named risk carrier and a priced right to stop |
+| Trialability | Intervention Characteristics | Deal Triage Calculator, Step 3, the three plug-in tests | Whether the buyer can try the product on its own work and reverse the decision. Where it can, the purchase is plug-in, nothing specific is built, and the Implementation Ledger does not run. |
+| Engaging | Process | Implementation Ledger, Test | The skeptic, the person the integration lands on, judges every row |
+| Planning, Executing | Process | Implementation Ledger, Stage | Gates, each with a named risk carrier and a priced right to stop |
 | Reflecting and Evaluating | Process | Sustaining Adoption Review | The working review and the RE-AIM value reading |
 
 **Not read by any instrument.** *Relative Priority* has no row: the deal record dates the economic event, and nothing reads how fast its urgency fades. *Cosmopolitanism*, how far the buyer benchmarks against outside peers, has no row. Neither has a decision that turns on it yet, so neither is a gap to fill until one does.
 
-**Frame alignment has no instrument.** Snow's four processes, bridging, amplification, extension and transformation, move what a stakeholder believes. Under the second standing assumption that changes the buyer's estimate and leaves what the change is worth where it was. The Bargaining Ledger answers a reservation with a term that changes the plan, the scope, the sequence or the money. [Item 32](../01-foundation/06-calibration.md) in the list of predictions is the standing objection to that choice.
+**Frame alignment has no instrument.** Snow's four processes, bridging, amplification, extension and transformation, move what a stakeholder believes. Under the second standing assumption that changes the buyer's estimate and leaves what the change is worth where it was. The Consensus Ledger answers a reservation with a term that changes the plan, the scope, the sequence or the money. [P2](../01-foundation/04-predictions-and-tests.md) in the list of predictions is the standing objection to that choice.
 
-**Quotes and statistics.** Citable passages from these sources are collected in [source-quotes.md](../../publishing/02-tools/source-quotes.md). The numbers are recorded, with provenance, in the [citation audit](./audits/citation-provenance-audit.md).
+**Quotes and statistics.** Citable passages from these sources are collected in [source-quotes.md](./source-quotes.md). The numbers are recorded, with provenance, in the [citation audit](./audits/citation-provenance-audit.md).

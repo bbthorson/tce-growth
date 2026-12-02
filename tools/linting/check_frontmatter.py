@@ -5,9 +5,7 @@ No dependencies: the parser handles only the flat key/value and inline-list
 shapes this repo uses, and rejects anything more complicated rather than
 guessing. Run alongside check_playbook.py.
 
-Scope is theory/ and practice/, excluding the linting directory. publishing/
-is deliberately out of scope: style-references are verbatim records of what was
-published, and .vale.ini already exempts them for the same reason.
+Scope is theory/ and practice/, excluding the linting directory.
 """
 import os
 import re
