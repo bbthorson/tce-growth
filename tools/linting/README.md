@@ -14,7 +14,7 @@ Parent: [tools/](../) · Rules they enforce: [CLAUDE.md](../../CLAUDE.md)
 
 ### check_frontmatter.py
 
-Validates the YAML frontmatter block on every document in `theory/` and `practice/`. No dependencies.
+Validates the YAML frontmatter block on every document in `theory/`, `practice/` and `context/`. No dependencies.
 
 It checks six things:
 
