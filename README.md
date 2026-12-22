@@ -40,6 +40,7 @@ The theory is twelve claims, each with a test that could fail. None is confirmed
 |---|---|---|
 | **[theory/](./theory/)** | `theory/01-foundation/` + `theory/02-research/` | The Constitution, the claims' backing, predictions, open questions, and citable quotes. |
 | **[practice/](./practice/)** | `practice/` | The instruments, one or more per time. |
+| **[context/](./context/)** | `context/` | Short entry points for using the theory: a brief, a page for selling and a page for writing. |
 | **[empirical/](./empirical/)** | `empirical/` | Public-data empirical tests of the claims, with the data they pulled. |
 | **[tools/](./tools/)** | `tools/linting/` | The link, frontmatter and style checkers. |
 
@@ -51,13 +52,16 @@ Public writing, drafts, and publishing workflows live outside this repository.
 
 | If you want to... | Go here |
 |---|---|
+| Get the whole idea in one page | [context/brief.md](./context/brief.md) |
+| Work out what to do in a live deal | [context/selling.md](./context/selling.md) |
+| Write about it | [context/writing.md](./context/writing.md) |
 | Read the twelve claims | [00-tcg-constitution.md](./theory/01-foundation/00-tcg-constitution.md) |
 | See how the motions map onto product-led and sales-led | [01-motions.md](./theory/01-foundation/01-motions.md) |
 | See the evidence behind a claim | [theory/02-research/00-reading-guide.md](./theory/02-research/00-reading-guide.md) |
 | See what only evidence can settle | [04-predictions-and-tests.md](./theory/01-foundation/04-predictions-and-tests.md) |
 | See what the theory has not settled | [05-open-questions.md](./theory/01-foundation/05-open-questions.md) |
 | Read a market before picking a playbook | [practice/00-market-reading.md](./practice/00-market-reading.md) |
-| Read a live deal | [practice/deal-triage-calculator.md](./practice/deal-triage-calculator.md) |
+| Run the full reading on a deal | [practice/deal-triage-calculator.md](./practice/deal-triage-calculator.md) |
 
 ---
 
@@ -76,7 +80,7 @@ python3 tools/linting/check_playbook.py && \
 python3 tools/linting/check_frontmatter.py && vale .
 ```
 
-Theory changes flow downstream to practice, never the reverse. [CLAUDE.md](./CLAUDE.md) lists the drift rules: what must be recorded in the same commit as a new statistic, a rename or an equation change.
+Theory changes flow downstream to practice and context, never the reverse. [CLAUDE.md](./CLAUDE.md) lists the drift rules: what must be recorded in the same commit as a new statistic, a rename or an equation change.
 
 ---
 

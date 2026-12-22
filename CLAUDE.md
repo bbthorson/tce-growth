@@ -2,6 +2,12 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Using the theory, or changing it
+
+- **Helping with a deal, a call or an account:** read `context/brief.md`, then `context/selling.md`, and open only the instrument it points to. Never write deal details into this repository, which is public.
+- **Helping with a post or an essay:** read `context/brief.md`, then `context/writing.md`, and open only the research files the chosen argument names. Drafts belong in the writing repository.
+- **Editing this repository:** the rest of this file applies.
+
 ## What this repo is
 
 A knowledge base for **Transaction Cost Growth (TCG)**, a theory of go-to-market built on transaction cost economics: what a deal costs a buyer beyond the price decides how it has to be sold. Search-led, consensus-led and implementation-led are motions inside it, each named after the cost it carries. Turnkey is the market where buyers can carry every cost alone and the purchase is plug-in. `theory/01-foundation/01-motions.md` maps them onto PLG and SLG. Almost all content is Markdown.
@@ -10,6 +16,7 @@ A knowledge base for **Transaction Cost Growth (TCG)**, a theory of go-to-market
 |---|---|
 | `theory/` | Develop and pressure-test the framework. Axioms, claims, academic backing, predictions, open questions. |
 | `practice/` | Operationalize theory. The instruments the claims name. |
+| `context/` | Short entry points for using the theory in a deal or a piece of writing. Summaries that cite the claims and add none. |
 | `empirical/` | Public-data empirical tests of the claims (scripts and cached counts). Not a linter check. |
 | `tools/` | The two Python linters and the Vale style that keep the repo consistent. Python, no dependencies. |
 
@@ -34,7 +41,7 @@ The premise: buying costs the buyer three things beyond price (search, consensus
 
 Where any file and the Constitution disagree, the Constitution governs.
 
-The dependency chain runs one way: `theory/` → `practice/`. Changes to theory propagate downstream. Changes to practice never modify theory.
+The dependency chain runs one way: `theory/` → `practice/` → `context/`. Changes to theory propagate downstream. Changes to practice never modify theory, and `context/` modifies neither.
 
 Read before editing:
 - **Any `practice/` file**: `practice/README.md`, for the question each instrument answers and the three-question test every section must pass. For the ledgers and the Adoption Review, also `theory/02-research/implementation-science.md`, section "Where each construct is read", so an edit does not drop a construct. The Deal Triage Calculator (`practice/deal-triage-calculator.md`) is referenced by nearly every instrument. No instrument scores a deal or adds the costs together, so do not add a score, a band or a fraction to one.
@@ -58,7 +65,7 @@ Vale enforces the vocabulary, emoji, and punctuation rules defined in `tools/lin
 - **Em dashes and semicolons**: at most 30 per file for reference material. Restructure into periods rather than raising the limit.
 - **Active voice with named actors.** No "It's not X, it's Y" constructions. No hype words, no emojis.
 - **The Constitution is claims-first.** A statement that cannot be traced to one of the twelve claims does not belong in it. Operational content belongs in `practice/`.
-- **Frontmatter**: every file in `theory/` and `practice/` opens with `title` (matching the H1), `layer`, `status`, optional `version`, `operationalizes` and `canonical_source`. `check_frontmatter.py` enforces the schema. `grep -rl "axiom-1" theory/ practice/` lists everything that claims to derive from an axiom.
+- **Frontmatter**: every file in `theory/`, `practice/` and `context/` opens with `title` (matching the H1), `layer`, `status`, optional `version`, `operationalizes` and `canonical_source`. `check_frontmatter.py` enforces the schema. `grep -rl "axiom-1" theory/ practice/ context/` lists everything that claims to derive from an axiom.
 
 ## Drift rules
 
@@ -67,6 +74,7 @@ Do each step in the same commit as the change.
 - **New headline statistic in `theory/`**: add a row to `theory/02-research/audits/citation-provenance-audit.md` with an honest verification status. When two files disagree on a number, record it there first, then fix both against the primary source.
 - **New coefficient, threshold or band edge**: do not add one. The Constitution states no measured quantity. A prediction that only evidence can settle goes in `theory/01-foundation/04-predictions-and-tests.md`.
 - **Changing the accounting**: `02-mathematical-models.md` sections 1.1 to 1.4 hold the only equations left. The price-window figure under claim 8 is a fixed image, so a change there means redrawing it by hand.
+- **Changing a claim, an instrument's name or routing, or an open question or prediction**: check the three files in `context/`, which restate the claims in one line each and point at the rest by name, letter or number. Keep `context/brief.md` under 1,000 words, and put no statistic in `context/`.
 - **Renaming anything canonical**: grep the whole repo for the old term, add it to `swap:` in `tools/linting/styles/TCG/RetiredTerms.yml`, and bump the Constitution version and the root README footer together. Then check descriptions, not just names: a paragraph can use every current term and still describe a superseded axiom. `tools/linting/README.md` has the detail.
 
 ## Checking your work

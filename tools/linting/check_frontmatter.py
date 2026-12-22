@@ -1,23 +1,23 @@
 #!/usr/bin/env python3
-"""Validate YAML frontmatter across theory/ and practice/.
+"""Validate YAML frontmatter across theory/, practice/ and context/.
 
 No dependencies: the parser handles only the flat key/value and inline-list
 shapes this repo uses, and rejects anything more complicated rather than
 guessing. Run alongside check_playbook.py.
 
-Scope is theory/ and practice/, excluding the linting directory.
+Scope is theory/, practice/ and context/, excluding the linting directory.
 """
 import os
 import re
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-SCOPE = ("theory", "practice")
+SCOPE = ("theory", "practice", "context")
 EXCLUDE_DIRS = {".git", ".claude", "linting", "node_modules"}
 
 REQUIRED = ("title", "layer", "status")
 OPTIONAL = ("version", "operationalizes", "canonical_source")
-LAYERS = {"theory", "practice"}
+LAYERS = {"theory", "practice", "context"}
 STATUSES = {"active", "under-review", "superseded"}
 AXIOMS = {"axiom-1", "axiom-2", "axiom-3"}
 
