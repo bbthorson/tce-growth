@@ -12,7 +12,7 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 Version: 10.0
 Goal: Read one deal at Time1, under its market reading. Five questions, in order. Does this buyer pay for the problem? Is its workflow settled? Is the purchase plug-in or built-in? Which cost is in the way? What must the seller's spending do? The answers route the deal to an instrument.
 
-**Canonical reference:** [Constitution 7.1](../theory/01-foundation/00-tcg-constitution.md), claims 6 to 9, with claim 2 read on one buyer and claim 12 for what a built-in purchase settles before anyone builds. The Constitution's Part II asks the same questions of a stall, in the same order.
+**Canonical reference:** [Constitution 7.2](../theory/01-foundation/00-tcg-constitution.md), claims 6 to 9, with claim 2 read on one buyer and claim 12 for what a built-in purchase settles before anyone builds. The Constitution's Part II asks the same questions of a stall, in the same order.
 
 | | |
 |---|---|
@@ -98,6 +98,8 @@ A demonstration reaches misfits in function and data. Misfits in roles, controls
 ## Step 4: Which cost is in the way?
 
 Read each cost as in the way or not, backed by a count. Take each reading twice: what discovery finds, and what the buyer says before discovery it expects. The buyer decides on what it expects.
+
+**On a stalled deal, ask what lies behind the stop.** Where a buyer stops is not always what stopped it (claim 2). Ask each role: if you were certain this would work here, what would still stop you? "Nothing" points to implementation, and proof in the buyer's own environment is the work. A budget, a team or a colleague points to consensus, and proof can harden that objection.
 
 ### Search
 

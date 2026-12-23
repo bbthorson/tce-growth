@@ -19,7 +19,7 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 - Kumar, V., Bhagwat, Y. & Zhang, X. (2015). "Regaining 'Lost' Customers." *Journal of Marketing*. (secondary)
 - Edelman and LinkedIn (2024). *B2B Thought Leadership Impact Report*. (secondary, from [PR Daily's coverage](https://www.ragan.com/edelman-and-linkedin-report-thought-leadership/))
 
-**Status.** This file proposes an extension to claims 2 and 3 of the [Constitution](../01-foundation/00-tcg-constitution.md). No claim states it yet. The idea came from field observation, which supplies a hypothesis and no evidence.
+**Status.** Claim 2 of the [Constitution](../01-foundation/00-tcg-constitution.md) states the first part, that where a buyer stops is not always what stopped it. The rest is a proposed extension to claims 2 and 3 that no claim states: the loop between noise and distrust, and a signal that brings buyers back. The idea came from field observation, which supplies a hypothesis and no evidence.
 
 **Abstract.** Some buyers have the problem, pay for it today, and have stopped looking for a seller. They expect any purchase to fail later, in procurement or in the build. A seller sees none of them and reads the gap as low awareness. The proposal is that bad experiences create that expectation, noise keeps it from being corrected, and work a weak seller could not produce can reopen the question. Evidence from consumer and investor markets supports the first three steps. Whether such a signal brings back a buyer that had already left is untested, and that is the step with the most original content.
 
@@ -129,7 +129,7 @@ The evidence comes from shoppers, investors and freelancers. No study found here
 ## Supports in TCG
 
 - **Claim 3.** Bai is a field experiment on its central idea: a claim any seller can copy changes little, and one a weak seller cannot copy earns belief. It also sharpens the claim's line on insight given away. Such insight is believed because it would cost a weak seller more, and cost alone does not do it.
-- **Claim 2.** A buyer that expects a later cost can stop before it looks. That is why each row of the claim compares markets and does not place every buyer.
+- **Claim 2.** Section 1 is the claim's line that where a buyer stops is not always what stopped it, applied to buyers who never look.
 - **Claim 6.** Section 3 proposes what a seller of built-in work can show where a trial is impossible.
 - **Question C.** Section 1's futility is the belief that question sets against a floor.
 

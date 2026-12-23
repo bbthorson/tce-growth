@@ -14,7 +14,7 @@ version: 2.1
 
 **The term index is an index, not a source of truth.** Every entry carries a one-line identifier and a link to where the concept is defined. The identifier exists so you can confirm you found the right entry, not so you can skip reading the source. If an entry and its linked source disagree, **the source wins** and the entry is a bug. Report it or fix it.
 
-The term index matches Constitution 7.1.
+The term index matches Constitution 7.2.
 
 ---
 
@@ -116,7 +116,7 @@ A *market* is the buyers who call a problem by one name, and a *deal* is one buy
 
 ## Notation
 
-Constitution 7.1 holds no equation. The only symbols left in the theory are the ones in [02-mathematical-models.md](./02-mathematical-models.md) sections 1.1 to 1.4, which defines each where it uses it. No instrument in `practice/` uses a symbol.
+Constitution 7.2 holds no equation. The only symbols left in the theory are the ones in [02-mathematical-models.md](./02-mathematical-models.md) sections 1.1 to 1.4, which defines each where it uses it. No instrument in `practice/` uses a symbol.
 
 ---
 

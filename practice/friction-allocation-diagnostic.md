@@ -12,7 +12,7 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 Version: 2.0
 Goal: Decide whether one piece of evidence counts as verification, meaning a buyer can rely on it to lower what it cannot check. Evidence that fails is a claim, however much it cost to produce.
 
-**Canonical reference:** [Constitution 7.1](../theory/01-foundation/00-tcg-constitution.md), claim 3: a signal informs only when it costs a weak seller more than a strong one. The diagnostic tests whether a piece of the seller's spending gives the buyer evidence it can check, which is what claim 8 asks of it. It does not test spending that lowers the cost at Time2, so a discovery workshop can fail here and still earn its cost under claim 9. Why each of the four principles is needed is argued in [costly-signals.md](../theory/02-research/costly-signals.md).
+**Canonical reference:** [Constitution 7.2](../theory/01-foundation/00-tcg-constitution.md), claim 3: a signal informs only when it costs a weak seller more than a strong one. The diagnostic tests whether a piece of the seller's spending gives the buyer evidence it can check, which is what claim 8 asks of it. It does not test spending that lowers the cost at Time2, so a discovery workshop can fail here and still earn its cost under claim 9. Why each of the four principles is needed is argued in [costly-signals.md](../theory/02-research/costly-signals.md).
 
 | | |
 |---|---|

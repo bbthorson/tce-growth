@@ -12,7 +12,7 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 Version: 4.0
 Goal: Read a market at Time0, before any deal, and decide what the seller has to be built to do. The reading says whether buyers pay for the problem today, which cost stands in their way, whether a floor or a belief holds them out, whether the seller is built and paid for that cost, and one of pursue, restructure or decline. The motion an organization builds follows from this reading. It does not follow from the motion that worked for a seller in another market.
 
-**Canonical reference:** [Constitution 7.1](../theory/01-foundation/00-tcg-constitution.md), claims 1 to 5. [01-motions.md](../theory/01-foundation/01-motions.md) carries the argument behind each step.
+**Canonical reference:** [Constitution 7.2](../theory/01-foundation/00-tcg-constitution.md), claims 1 to 5. [01-motions.md](../theory/01-foundation/01-motions.md) carries the argument behind each step.
 
 | | |
 |---|---|
@@ -93,7 +93,7 @@ Two costs in the way means both motions run. Nothing here ranks them, and [Quest
 
 **Cross-check against where buyers stop.** Buyers stop in three places. They never look. They look and decide nothing. They sign and fail to adopt. Read the second and third from the seller's own records. Before any deals, read them from public requests for proposal that never became a purchase and from interviews with buyers who chose no one. The first is in no seller's records. It takes asking buyers that no seller has met. Claim 2 names the place where more buyers stop under each reading: they never look where the workflow is not settled, they decide nothing where the organization is complex, and they sign and fail to adopt where the workflow is entangled.
 
-**Where the rows and the stopping point disagree, record it.** One buyer can stop early. A buyer that expects its organization to fight the change may never look, and the seller records a search problem. A market whose buyers mostly stop somewhere else counts against the reading, and claim 2's test reads exactly that.
+**Where the rows and the stopping point disagree, record it.** Where a buyer stops is not always what stopped it (claim 2). A buyer that expects its organization to fight the change may never look, and the seller records a search problem. A market whose buyers mostly stop somewhere else counts against the reading, and claim 2's test reads exactly that.
 
 ---
 

@@ -12,7 +12,7 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 Version: 2.0
 Goal: On one built-in deal, find out what each side does not know about the other, and settle who carries which risk before either side builds. One ledger, one row per workflow step, shared in full with the buyer. It grows a column at each of three stages: **Map**, which the field calls the Blueprint, **Test**, the Red Team, and **Stage**, the Mutual Implementation Plan. Maintain runs after signature in the [Sustaining Adoption Review](./adoption-review.md).
 
-**Canonical reference:** [Constitution 7.1](../theory/01-foundation/00-tcg-constitution.md). Claim 9 for Map: discovery skipped at Time1 returns at Time2 and grows. Claim 7 for Test: the seller walks the buyer through how the project would fail before anyone signs. Claim 12 for Stage: the two sides settle who carries which risk, in stages, with a point at each where either can stop at a known price.
+**Canonical reference:** [Constitution 7.2](../theory/01-foundation/00-tcg-constitution.md). Claim 9 for Map: discovery skipped at Time1 returns at Time2 and grows. Claim 7 for Test: the seller walks the buyer through how the project would fail before anyone signs. Claim 12 for Stage: the two sides settle who carries which risk, in stages, with a point at each where either can stop at a known price.
 
 | | |
 |---|---|

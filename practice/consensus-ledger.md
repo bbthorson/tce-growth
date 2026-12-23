@@ -12,7 +12,7 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 Version: 2.0
 Goal: On one deal, collect each decision role's objection apart, answer it in the arrangement, and name who inside the buyer holds the decision together. The ledger is two documents: a **private decision-role map**, filled one to one and never shared, and a **shared arrangement record**, which lists terms and names no role.
 
-**Canonical reference:** [Constitution 7.1](../theory/01-foundation/00-tcg-constitution.md), claim 7. Implementation is a fear at Time1, and it acts through the buyer's own people, so the seller invites the organization's scrutiny before anyone signs. Claim 2 for why a complex organization means more roles that can say no, and claim 8 for the spend threshold that removes an approver.
+**Canonical reference:** [Constitution 7.2](../theory/01-foundation/00-tcg-constitution.md), claim 7. Implementation is a fear at Time1, and it acts through the buyer's own people, so the seller invites the organization's scrutiny before anyone signs. Claim 2 for why a complex organization means more roles that can say no, and claim 8 for the spend threshold that removes an approver.
 
 | | |
 |---|---|
