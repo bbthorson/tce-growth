@@ -46,7 +46,7 @@ Cite a claim by its number.
 **Time1, contracting**
 
 6. A purchase is plug-in or built-in, and each needs a different sale.
-7. Before signature implementation is a fear, and it acts through the buyer's own people. Invite their scrutiny.
+7. Before signature implementation is a fear, and it acts through the buyer's own people. Some doubt it will work, and some expect to lose by it. Invite their scrutiny.
 8. A discount moves money and lowers no cost. The one exception is a price taken under a spend threshold, which removes an approver.
 9. Work skipped in the sale moves to implementation and grows.
 

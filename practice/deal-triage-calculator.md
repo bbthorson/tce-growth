@@ -120,7 +120,7 @@ Read each cost as in the way or not, backed by a count. Take each reading twice:
 
 ### Implementation
 
-**In the way when** the purchase is built-in. At Time1 implementation is a fear, and it acts through the buyer's own decision roles (claim 7).
+**In the way when** the purchase is built-in. At Time1 implementation is a fear, and it acts through the buyer's own decision roles (claim 7). A role that doubts the product will work here belongs to this reading. A role that expects to lose budget, headcount or standing belongs to consensus, even where the building causes the loss.
 
 **Count, to size the work:** integration points, plus workflows that change, plus undocumented exception paths. An undocumented exception path is one branch of the workflow with no written handling and no volume attached. Ask the technical owners about the integrations and the operating owners about the changed workflows, because different people carry each.
 

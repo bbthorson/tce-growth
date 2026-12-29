@@ -38,7 +38,7 @@ Pick one per piece.
 
 *Time1. Claims 6 and 7.*
 
-- **Argument.** Some purchases work on arrival, and some have to be built into the buyer. The second kind is sold to an organization, whose fear of the work speaks through its own people.
+- **Argument.** Some purchases work on arrival, and some have to be built into the buyer. The second kind is sold to an organization, whose fear of the work speaks through its own people. Some doubt it will work, which is implementation, and some expect to lose by it, which is consensus.
 - **Backing.** Williamson (1985) for investment that is worth less elsewhere. Webster and Wind (1972) for the buyer as a coalition, in [buying-center-dynamics.md](../theory/02-research/buying-center-dynamics.md). Strong and Volkoff (2010) for misfits a demonstration cannot show, in [process-misfit.md](../theory/02-research/process-misfit.md).
 - **Best objection.** People may not state a private objection to a seller at all (P13).
 - **Hold back.** Cite the Standish CHAOS figures as what buyers believe about projects, never as failure rates. [fear-of-failure.md](../theory/02-research/fear-of-failure.md) says why.
