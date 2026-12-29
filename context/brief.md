@@ -22,8 +22,8 @@ Does the buyer pay for the problem today, in staff time, a workaround, an incumb
 | Cost | The buyer's question | How it looks when it stops them | What lowers it |
 |---|---|---|---|
 | **Search** | What exists, and which seller can I trust? | They never look | Teaching, a channel that reaches them, a signal that costs the seller something |
-| **Consensus** | Can my organization agree to this? | They look and decide nothing | Each decision role's concern answered |
-| **Implementation** | Will it work here, and will the seller deliver? | They sign and fail to adopt, or fear of it stops the signature | Discovery, proof in their own environment, a plan both sides hold |
+| **Consensus** | Can my organization agree to this? | They look and decide nothing, or expect a fight and never look | Each decision role's concern answered |
+| **Implementation** | Will it work here, and will the seller deliver? | They sign and fail to adopt, or doubt it will work here and never sign | Discovery, proof in their own environment, a plan both sides hold |
 
 Buyers act on the cost they *expect*. A seller that lowers a cost and never shows it gains nothing.
 
@@ -38,7 +38,7 @@ Cite a claim by its number.
 **Time0, the market**
 
 1. The kind of cost in the way decides how to sell.
-2. The state of the workflow and the complexity of the organization predict that cost before any deal.
+2. The state of the workflow and the complexity of the organization predict that cost before any deal. Where a buyer stops is not always what stopped it.
 3. A claim that costs nothing to make raises every buyer's search cost. Buyers believe a seller for what it gave up.
 4. Rules set a floor that no single deal lowers, and the floor favors whoever already paid it.
 5. A seller reaches only the buyers whose cost it is built to carry, and pays its people for work on that cost.
@@ -46,7 +46,7 @@ Cite a claim by its number.
 **Time1, contracting**
 
 6. A purchase is plug-in or built-in, and each needs a different sale.
-7. Before signature implementation is a fear, and it acts through the buyer's own people. Invite their scrutiny.
+7. Before signature implementation is a fear, and it acts through the buyer's own people. Some doubt it will work, and some expect to lose by it. Invite their scrutiny.
 8. A discount moves money and lowers no cost. The one exception is a price taken under a spend threshold, which removes an approver.
 9. Work skipped in the sale moves to implementation and grows.
 

@@ -12,7 +12,7 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 Version: 3.0
 Goal: After signature, read whether the product worked here before the renewal does, keep what the two deal ledgers settled from coming undone, and earn the renewal on delivered evidence. It runs the Maintain stage of the [Implementation Ledger](./implementation-ledger.md) and the [Consensus Ledger](./consensus-ledger.md), and the standing review the Implementation Ledger's Stage agreed before either side built.
 
-**Canonical reference:** [Constitution 7.1](../theory/01-foundation/00-tcg-constitution.md), claim 10: whether the product worked here decides renewal, and a review held before the renewal is where both sides read it. Claim 11 for pricing the renewal, and claim 12 for the standing review.
+**Canonical reference:** [Constitution 7.2](../theory/01-foundation/00-tcg-constitution.md), claim 10: whether the product worked here decides renewal, and a review held before the renewal is where both sides read it. Claim 11 for pricing the renewal, and claim 12 for the standing review.
 
 | | |
 |---|---|

@@ -16,7 +16,7 @@ status: active
 - **Abstract only.** A peer-reviewed source read at its abstract. Cite the direction and not the size until someone reads the paper.
 - **Unverified.** No primary source is confirmed. Do not cite externally.
 
-**Last reviewed:** 2026-12-01. This file holds only figures currently cited in `theory/`.
+**Last reviewed:** 2026-12-23, for the section on distrust only. The rest was reviewed on 2026-12-01. This file holds only figures currently cited in `theory/`.
 
 ---
 
@@ -89,6 +89,18 @@ status: active
 
 ---
 
+## Distrust, signals and buyers who leave
+
+| Statistic | Cited in | Primary source | Status |
+|---|---|---|---|
+| Advisers with clients in areas one standard deviation more exposed to Madoff victims lost an extra 4.9% of assets, with no reversal up to four years later | [buyers-who-stop-looking.md](../buyers-who-stop-looking.md) | Gurun, Stoffman & Yonker (2018), "Trust Busting," *Review of Financial Studies*, 31(4) | **Primary linked** ([2016 working paper](https://runi.ac.il/media/mamp4mk1/trust-busting.pdf)). The published version was read at the abstract, so check the size there before quoting it. |
+| eBay buyers steered toward better sellers returned about 0.3 of a percentage point more often, on a base near 62% | [buyers-who-stop-looking.md](../buyers-who-stop-looking.md) | Nosko & Tadelis (2015), NBER Working Paper 20830 | **Primary linked** ([authors' slides](https://simons.berkeley.edu/sites/default/files/docs/4034/tadelisagt.pdf), slide 26). The paper itself has not been opened. |
+| 98% of shoppers said no local seller offered better quality (60 markets) | [buyers-who-stop-looking.md](../buyers-who-stop-looking.md) | Bai (2025), "Melons as Lemons," *Review of Economic Studies*, 92(6) | **Primary linked** ([2018 working paper](https://www.povertyactionlab.org/sites/default/files/research-paper/Melons-as-Lemons_Bai_July2018.pdf)). The published version was read at the abstract, which carries no figures. |
+| 30 to 40% higher profit under the laser label, and none under the sticker | [buyers-who-stop-looking.md](../buyers-who-stop-looking.md) | Bai (2025), "Melons as Lemons," *Review of Economic Studies*, 92(6) | **Primary linked** (same working paper, Table 5). The published abstract confirms the direction. |
+| None of 57 traceable sellers still separated melons by quality a year later | [buyers-who-stop-looking.md](../buyers-who-stop-looking.md) | Bai (2025), "Melons as Lemons," *Review of Economic Studies*, 92(6) | **Primary linked** (same working paper, section 5.6). |
+| 51% fall in the link between a tailored cover letter and a callback after an AI writing tool launched | [buyers-who-stop-looking.md](../buyers-who-stop-looking.md) | Cui, Dias & Ye (2025), "Signaling in the Age of AI" | **Primary linked** ([arXiv 2509.25054](https://arxiv.org/html/2509.25054v2)). A working paper, read in part through an extraction. |
+| 75% of decision-makers said thought leadership prompted them to research something they had not been considering (2024) | [buyers-who-stop-looking.md](../buyers-who-stop-looking.md) | Edelman and LinkedIn, *B2B Thought Leadership Impact Report* (2024) | **Primary named.** Read only in [PR Daily's coverage](https://www.ragan.com/edelman-and-linkedin-report-thought-leadership/). Self-reported vendor research. The report's question wording and base are unchecked. |
+
 ## Cited without a number
 
 - Larkin (2014) is cited in [value-and-persuasion.md](../value-and-persuasion.md) for the direction of its finding. The paper was read at the abstract, so its size is not quoted.
@@ -96,6 +108,7 @@ status: active
 - The results in [sat-threshold-test.md](../sat-threshold-test.md) are the repository's own measurements. The script and counts in `empirical/` reproduce them.
 - Schiebler, Lee and Brodbeck (2026), a meta-analysis of expectation and disconfirmation in *Journal of the Academy of Marketing Science*, is cited qualitatively in [value-and-persuasion.md](../value-and-persuasion.md) and marked unconfirmed there. Not located at the primary.
 - The sources listed in section 4 of [04-predictions-and-tests.md](../../01-foundation/04-predictions-and-tests.md) reached the repository through outside reviews. No file quotes a figure from them. Open the paper before any file does.
+- Kumar, Bhagwat and Zhang (2015), on winning back lost customers, is cited in [buyers-who-stop-looking.md](../buyers-who-stop-looking.md) for direction only, from secondary accounts.
 
 ## Maintaining this file
 

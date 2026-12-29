@@ -2,12 +2,12 @@
 title: "The Constitution of Transaction Cost Growth (TCG)"
 layer: theory
 status: active
-version: 7.1
+version: 7.2
 ---
 
 # The Constitution of Transaction Cost Growth (TCG)
 
-**Version:** 7.1
+**Version:** 7.2
 **Purpose:** To state the twelve claims everything else in this repository derives from. A buyer and a seller make three decisions in order: whether to enter a market, whether to sign, and whether to renew. Each axiom covers one of those times and asks one question of each party. Each claim carries a test that could fail. A claim that cannot be traced to one of the twelve does not belong here.
 
 > [!IMPORTANT]
@@ -51,7 +51,7 @@ Implementation has three parts: the buyer's doubt that the product will fit, the
 | **Consensus** | Can my organization agree to this? | Time1 | Each decision role's concern answered in the arrangement |
 | **Implementation** | Will it work here, and will the seller deliver? | Time2 | Discovery, proof in the buyer's own environment, a plan both sides hold |
 
-**A cost is named for the buyer's question, and not for when the buyer asks it.** A trial answers the implementation question before signature, and it settles it only for a plug-in purchase. Consensus is about who must agree. Implementation is about what must work. Before signature the work has not started, so the buyer holds only a fear of it, and each role holds its own: that the product will not work, or that the change will cost the role its budget, headcount or standing. Either fear reaches the deal as a role that will not agree. So at Time1 implementation acts as consensus, which is claim 7, and a buyer that looks and decides nothing has stopped at consensus whichever fear lies behind it.
+**A cost is named for the buyer's question, and not for when the buyer asks it.** A trial answers the implementation question before signature, and it settles it only for a plug-in purchase. Consensus is about who must agree. Implementation is about what must work. Before signature the work has not started, so the buyer holds only a fear of it, and each role holds its own: that the product will not work, or that the change will cost the role its budget, headcount or standing. Either fear reaches the deal as a role that will not agree, which is claim 7, so from the seller's side the two look alike. The fear behind the stop names the cost. Doubt that the product will work here is implementation. A role that would lose by the change is consensus, even where building the product in is what causes the loss. Proof answers the first and can harden the second, because the change that works is the one that costs the role something.
 
 **The seller can carry part of each cost.** Sales is the seller carrying it before the buyer commits, and account management is the seller carrying it after. That pays when the seller does the work more cheaply than the buyer could, usually because it has done the work many times and the buyer is doing it once. A seller funded from outside the market can carry a cost at a loss that no deal repays. The market then looks easier to sell into than it is, and the cost returns when the funding stops.
 
@@ -81,7 +81,7 @@ Two sources divide the work. Dahlman classified the costs of using a market by k
 
 **Claim 1. The kind of cost in the way decides how to sell.** A motion is named for the cost it carries: search-led, consensus-led or implementation-led. Product-led and sales-led name the seller's tool and say nothing about the buyer. Leaders often pick a motion because it is in fashion. They hire forward-deployed engineers where implementation is not what stops their buyers, or add outbound email where the market is already too loud to hear it. The relay model gives each funnel stage one role and one fixed playbook and pays on bookings. It is the right motion for a Turnkey market and the wrong one elsewhere. [01-motions.md](./01-motions.md) maps the incumbent names.
 
-*Fails if*, in a market where most stopped buyers stop in one place, sellers built for the cost at that place win and keep buyers no better than sellers in the same market built for another. Where buyers stop is read from sellers' records and from a survey of buyers no seller has met, and not from claim 2's reading. It also fails if a seller that adds one motion's work sees its win rate and retention rise no more among buyers who were stopping at that cost than among buyers who were stopping elsewhere.
+*Fails if*, in a market where one cost stops most of the buyers who stop, sellers built for that cost win and keep buyers no better than sellers in the same market built for another. The cost is read by asking stopped buyers, including buyers no seller has met, what they expected to go wrong, and not from where they stopped or from claim 2's reading. It also fails if a seller that adds one motion's work sees its win rate and retention rise no more among buyers that cost was stopping than among buyers another cost was stopping.
 
 **Claim 2. Two things a leader can see predict that cost before any deal.** Both are read across the buyers in a market. Buyers stop in three places, one for each cost: they never look, they look and decide nothing, or they sign and fail to adopt. Each reading names the place where more buyers stop.
 
@@ -92,9 +92,9 @@ Two sources divide the work. Dahlman classified the costs of using a market by k
 | The workflow is settled and entangled | A change has knock-on effects | They sign and fail to adopt | Prove it will work here, and carry the change |
 | The buyer's organization is complex | More roles can say no, and more has to change | They look and decide nothing | Bring the organization to a decision |
 
-A buyer that expects a later cost can stop earlier. So each row compares markets, and it does not place every buyer.
+**Where a buyer stops is not always what stopped it.** A buyer looks only if it expects the purchase to survive what follows. One that expects its organization to fight the change may never look. One that doubts the product will work here may look and decide nothing. The seller's records show the place, and the workflow and the organization point to the cause. A seller that reads the place alone sends more messages to buyers who had given up, or works on agreement where the buyer doubted the fit. So each row compares markets, and it does not place every buyer.
 
-*Fails if* any of three orderings is absent across markets read before any deal. Fewer of a market's buyers start an evaluation with any seller where the workflow is not settled than where it is. More of the buyers who look decide nothing where the organization is complex than where it is simple. More of the buyers who sign fail to adopt where the workflow is entangled than where it stands alone.
+*Fails if* any of three orderings is absent across markets read before any deal. Fewer of a market's buyers start an evaluation with any seller where the workflow is not settled than where it is. More of the buyers who look decide nothing where the organization is complex than where it is simple. More of the buyers who sign fail to adopt where the workflow is entangled than where it stands alone. It also fails if, among buyers who looked and decided nothing, proof in the buyer's own environment moves no more of them where the workflow is entangled and the organization simple than where the organization is complex and the workflow stands alone, or if work on each role's concern does not show the reverse.
 
 **Claim 3. A claim that costs nothing to make raises every buyer's search cost.** Where buyers cannot tell good sellers from bad, they assume the worst and many buy from no one (Akerlof 1970). Each seller's message also adds to a volume that no seller pays for, so more outreach into a loud market lowers the response to every sender ([channel-collapse.md](../02-research/channel-collapse.md)). A buyer believes a seller for what it gave up: a published price, a capped customer load, a guarantee. Such a signal informs only when it costs a weak seller more than a strong one (Spence 1973). Insight given away works the same way. It helps rivals too, and it is believed because it cost something. The same test applies to whoever recommends a seller. A channel, marketplace or analyst paid on referral loses nothing when a bad recommendation passes, so its word is cheap too. The [Friction Allocation Diagnostic](../../practice/friction-allocation-diagnostic.md) tests a signal. A Turnkey market does not stay Turnkey on its own, because a market that is cheap to enter fills with sellers whose claims all sound alike.
 
@@ -106,7 +106,7 @@ A buyer that expects a later cost can stop earlier. So each row compares markets
 
 **Claim 5. A seller reaches only the buyers whose cost it is built to carry, and it pays its people for work on that cost.** What a seller builds before its first deal, the people and methods that carry one kind of cost, is something no single deal repays. Its addressable market is therefore set by what it is built to do. Deals that die at the same stage for the same reason are usually outside that reach, and coaching representatives harder does not bring them in. Pay follows the same cost. Where little is in the way, pay rewards fast movement from search to contract. Where implementation is in the way, part of the pay waits until the implementation confirms the scope. That holds only where the seller has defined what a complete discovery is. Where it has not, the representative is not paid on an outcome they cannot affect.
 
-*Fails if* sellers built to carry a market's cost convert and retain buyers stopped at that cost no better than sellers entering the same segment without that organization built. It also fails if, where discovery is defined, representatives paid partly on confirmed scope produce as many scope changes after signature as representatives paid on bookings alone.
+*Fails if* sellers built to carry a market's cost convert and retain buyers stopped by that cost no better than sellers entering the same segment without that organization built. It also fails if, where discovery is defined, representatives paid partly on confirmed scope produce as many scope changes after signature as representatives paid on bookings alone.
 
 ---
 
@@ -120,7 +120,7 @@ A buyer that expects a later cost can stop earlier. So each row compares markets
 
 *Fails if* discovery, staging and a joint plan before signature raise close rates and renewal as much for plug-in purchases as for built-in ones.
 
-**Claim 7. Implementation is a fear at Time1, and it acts through the buyer's own people.** The work comes at Time2. At Time1 the buyer holds only an expectation of it, and each decision role asks what the change does to its own budget, headcount and standing. A buyer that cannot buy alone looks for the reasons its colleagues will say no, and a demonstration aimed at one person hands it more of them. So the seller invites the organization's scrutiny. It collects each role's objection apart, before any room convenes, and it walks the buyer through how the project would fail before anyone signs. Some deals die under that scrutiny. Each death counts against the practice, which has to earn it back in what the surviving deals keep. An agreement between the two firms binds the buyer that signs it. It does not bind the role whose budget the change cuts. So the arrangement answers each role by its position, which a successor inherits, and a sponsor with something riding on the outcome holds it together. [buying-center-dynamics.md](../02-research/buying-center-dynamics.md) carries the evidence, and the [Consensus Ledger](../../practice/consensus-ledger.md) is the instrument.
+**Claim 7. Implementation is a fear at Time1, and it acts through the buyer's own people.** The work comes at Time2. At Time1 the buyer holds only an expectation of it, and each decision role asks two things: whether the product will work here, and what the change does to its own budget, headcount and standing. The first is implementation, felt early. The second is consensus, and a built-in purchase brings more of it, because building something in changes more of what each role is measured on. So the work ahead makes a deal harder to agree to before anyone has done it. A buyer that cannot buy alone looks for the reasons its colleagues will say no, and a demonstration aimed at one person hands it more of them. So the seller invites the organization's scrutiny. It collects each role's objection apart, before any room convenes, and it walks the buyer through how the project would fail before anyone signs. Some deals die under that scrutiny. Each death counts against the practice, which has to earn it back in what the surviving deals keep. An agreement between the two firms binds the buyer that signs it. It does not bind the role whose budget the change cuts, and proof that the product works does not restore that budget. So the arrangement answers each role by its position, which a successor inherits, and a sponsor with something riding on the outcome holds it together. [buying-center-dynamics.md](../02-research/buying-center-dynamics.md) carries the evidence, and the [Consensus Ledger](../../practice/consensus-ledger.md) is the instrument.
 
 *Fails if* roles at buyers that cannot buy alone, asked one to one, object to what the change does to their own budget, headcount or standing no more often on built-in purchases than on plug-in ones. It also fails if, among buyers that cannot buy alone, deals where the seller collected each role's objection before a group demonstration keep no more revenue at first renewal, per deal opened, than deals led with the demonstration.
 
@@ -172,7 +172,7 @@ Ask in order, because each question assumes the one before it.
 | Claim | Failure | Signal |
 |---|---|---|
 | 1 | Imitation | A motion copied from another market, and an organization built to carry a cost its buyers do not have |
-| 2 | Unread market | The playbook chosen before anyone read the workflow or the buyer's organization |
+| 2 | Unread market | The playbook chosen before anyone read the workflow or the buyer's organization, or the place a buyer stopped taken for the cause |
 | 3 | Cheap talk | Claims any seller could make, and more of them sent |
 | 4 | Floor worked as a sales problem | Deal effort spent on a cost that no single deal lowers |
 | 5 | Paid for the wrong work | Bookings pay where implementation is the cost, or pay tied to an outcome the representative cannot affect |
@@ -190,7 +190,7 @@ A stall that matches none of these means the table is incomplete, which is worth
 
 ## Version
 
-**Current version: 7.1.** The framework's version tracks this document's, and the root README footer must agree, which `check_frontmatter.py` enforces.
+**Current version: 7.2.** The framework's version tracks this document's, and the root README footer must agree, which `check_frontmatter.py` enforces.
 
 ---
 

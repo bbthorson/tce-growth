@@ -96,7 +96,7 @@ Ellram's total cost of ownership looks beyond price to the acquisition, transact
 
 TCG concedes the sum. Before 7.0 it held that a low total built on one high cost could not clear a buyer. The evidence read cutoffs as steep penalties (Swait), and the author's own account has a hard-to-move organization seeking a gain large enough to justify the effort, so 7.0 dropped the rule. What TCG adds is the earlier question, whether the buyer buys from anyone, and the claim that the kind of cost decides the motion.
 
-**The open question.** Both neighbors model the costs as additive, so lowering any cost gains. Versions of TCG before 7.0 predicted an interaction, that work on a cost not in the way does little until the one in the way falls. No claim in 7.0 states it, and P5 records the question.
+**The open question.** Both neighbors model the costs as additive, so lowering any cost gains. Versions of TCG before 7.0 predicted an interaction, that work on a cost not in the way does little until the one in the way falls. No claim states it in that form. The second tests of claims 1 and 2 hold a weaker one, that work on a cost moves more of the buyers that cost stopped, and P5 records the rest.
 
 ## Academic channel and buying work
 

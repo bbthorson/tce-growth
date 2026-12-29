@@ -21,7 +21,8 @@ canonical_source: theory/01-foundation/00-tcg-constitution.md
 *Claims 1 and 2.*
 
 - **The reading has never been run.** Claims 1 and 2 say a leader can read the cost in the way before any deal. Without a worked case, the motion is still chosen by imitation.
-- **Claim 2 states where more buyers stop under each reading,** and its test is three orderings across markets. Claim 1's test reads where buyers stop and no longer borrows the reading. Nobody has run either.
+- **Claim 2 states where more buyers stop under each reading,** and its first test is three orderings across markets. Its second test takes buyers who stopped in one place and asks whether the remedy follows the cause. Claim 1's test reads what stopped buyers say they expected and does not borrow the reading. Nobody has run any of them.
+- **The cause behind a stop is claimed to be a later cost.** A buyer that stops at the decision because it never settled what it was buying would be an earlier cost showing late. Claim 2 does not cover that case.
 - **One stopping place is invisible to a seller.** A buyer that never looked is in no seller's records.
 - **Reachability has research and no measurement.** A buyer the seller cannot reach is the second blocker inside search. [channel-collapse.md](../02-research/channel-collapse.md) backs it, and the triage reads it as a yes or no.
 - **The reading counts missing work and not what the seller has to build.** Step 5 of the [Market Reading](../../practice/00-market-reading.md) names who does each piece of work today. It cannot tell work built once from work repeated in every deal, and it weighs a template the same as a field team. The verdict to restructure or decline needs that difference.
@@ -140,7 +141,7 @@ Nothing here is settled by writing. Both predictions are in [04-predictions-and-
 
 Claim 5 now has peer-reviewed backing on both halves ([buyer-cost-neighbors.md](../02-research/buyer-cost-neighbors.md)): Attewell (1992) on supply-side mediating institutions setting reach, and Anderson (1985), Anderson and Oliver (1987), and Larkin (2014) on behavior-based control versus bookings commission gaming. Constitution 7.1 also restated its first test directly around reach rather than contract values. Neither half has been tested on booked deal data.
 
-*Settled by:* comparing conversion and retention of buyers stopped at a cost across sellers built for that cost versus entrants without it, and scope changes under bookings pay versus scope-confirmed pay.
+*Settled by:* comparing conversion and retention of buyers stopped by a cost across sellers built for that cost versus entrants without it, and scope changes under bookings pay versus scope-confirmed pay.
 
 ### L. Unchecked prior art and originality
 
@@ -150,7 +151,7 @@ Every search for prior art was run with research tools, mostly at the abstract. 
 
 ### M. Known limits in the twelve falsifiers
 
-Two limits in the claim tests remain open. Claim 2's third ordering can be absent with the claim true: buyers who expect to fail may never sign, and sellers that already carry the change remove the failures. Claim 1's test reads a market where most stopped buyers stop in one place, and claim 2 reads where more stop than in other markets, so a market can read one way under claim 2 and give claim 1's test no majority to read. Smaller limits remain in the first tests of claims 3, 5 and 9 and in the test of claim 6. Nobody has run any of the twelve on booked deal data.
+Three limits in the claim tests remain open. Claim 2's third ordering can be absent with the claim true: buyers who expect to fail may never sign, and sellers that already carry the change remove the failures. Claim 1's test reads a market where one cost stops most of the buyers who stop, and claim 2 reads where more stop than in other markets, so a market can read one way under claim 2 and give claim 1's test no majority to read. Claim 1's test also rests on what stopped buyers say they expected, and people may give a safer reason than the true one (P13). Smaller limits remain in the first tests of claims 3, 5 and 9 and in the test of claim 6. Nobody has run any of the twelve on booked deal data.
 
 *Settled by:* running them on the records [04-predictions-and-tests.md](./04-predictions-and-tests.md) section 1 lists.
 

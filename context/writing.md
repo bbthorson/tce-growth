@@ -20,7 +20,7 @@ Pick one per piece.
 
 *Time0. Claims 1, 2 and 5.*
 
-- **Argument.** Three things stop buyers besides price, and the one in the way decides how to sell. A leader can read it from the workflow and the organization. Most copy a playbook. Pay should follow the same cost.
+- **Argument.** Three things stop buyers besides price, and the one in the way decides how to sell. A leader can read it from the workflow and the organization. Where a deal stalls is often not why, because buyers price a later cost early. Most copy a playbook. Pay should follow the same cost.
 - **Backing.** Dahlman (1979) for the three costs. Attewell (1992) for one barrier shaping how a whole market bought. Larkin (2014) for representatives following their pay. Start with [buyer-cost-neighbors.md](../theory/02-research/buyer-cost-neighbors.md).
 - **Best objection.** Is this new? Most of it is synthesis, and the same file says which parts look like the author's own.
 - **Hold back.** Nobody has run the market reading (Question A), and claim 5 is untested (Question K).
@@ -38,7 +38,7 @@ Pick one per piece.
 
 *Time1. Claims 6 and 7.*
 
-- **Argument.** Some purchases work on arrival, and some have to be built into the buyer. The second kind is sold to an organization, whose fear of the work speaks through its own people.
+- **Argument.** Some purchases work on arrival, and some have to be built into the buyer. The second kind is sold to an organization, whose fear of the work speaks through its own people. Some doubt it will work, which is implementation, and some expect to lose by it, which is consensus.
 - **Backing.** Williamson (1985) for investment that is worth less elsewhere. Webster and Wind (1972) for the buyer as a coalition, in [buying-center-dynamics.md](../theory/02-research/buying-center-dynamics.md). Strong and Volkoff (2010) for misfits a demonstration cannot show, in [process-misfit.md](../theory/02-research/process-misfit.md).
 - **Best objection.** People may not state a private objection to a seller at all (P13).
 - **Hold back.** Cite the Standish CHAOS figures as what buyers believe about projects, never as failure rates. [fear-of-failure.md](../theory/02-research/fear-of-failure.md) says why.
